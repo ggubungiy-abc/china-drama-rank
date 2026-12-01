@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T11:32:13+09:00",
-  "checkedAt": "2026-11-30T11:32:13+09:00",
+  "updatedAt": "2026-12-01T18:46:52+09:00",
+  "checkedAt": "2026-12-01T18:46:52+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -75,7 +75,7 @@
       "rating": 8.4,
       "qualityRank": 3,
       "popularityRank": 2,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -91,7 +91,7 @@
       "rating": 8.4,
       "qualityRank": 4,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -119,12 +119,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 8,
+      "popularityScore": 9,
       "rating": 8.2,
       "qualityRank": 6,
-      "popularityRank": 33,
+      "popularityRank": 38,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -5
     },
     {
       "id": "36675942",
@@ -411,12 +411,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 6,
+      "popularityScore": 7,
       "rating": 7.3,
       "qualityRank": 24,
-      "popularityRank": 24,
+      "popularityRank": 29,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -5
     },
     {
       "id": "36514978",
@@ -430,9 +430,9 @@
       "popularityScore": 7,
       "rating": 7.3,
       "qualityRank": 25,
-      "popularityRank": 29,
+      "popularityRank": 30,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "37297001",
@@ -558,9 +558,9 @@
       "popularityScore": 7,
       "rating": 7.1,
       "qualityRank": 33,
-      "popularityRank": 30,
+      "popularityRank": 31,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "36310054",
@@ -753,9 +753,9 @@
       "popularityScore": 9,
       "rating": 6.8,
       "qualityRank": 45,
-      "popularityRank": 38,
+      "popularityRank": 39,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "35321975",
@@ -822,6 +822,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38245102",
+      "titleCn": "邻人可疑",
+      "titleKr": "린런커이",
+      "url": "https://movie.douban.com/subject/38245102/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935098755.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": null,
+      "rating": 6.8,
+      "qualityRank": 50,
+      "popularityRank": null,
+      "qualityDelta": 7,
+      "popularityDelta": null
+    },
+    {
       "id": "37296285",
       "titleCn": "双姝美探",
       "titleKr": "솽수메이탄",
@@ -832,9 +848,9 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 50,
+      "qualityRank": 51,
       "popularityRank": null,
-      "qualityDelta": 7,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -849,7 +865,7 @@
       ],
       "popularityScore": 3,
       "rating": 6.7,
-      "qualityRank": 51,
+      "qualityRank": 52,
       "popularityRank": 14,
       "qualityDelta": -1,
       "popularityDelta": 0
@@ -865,26 +881,26 @@
       ],
       "popularityScore": 14,
       "rating": 6.7,
-      "qualityRank": 52,
+      "qualityRank": 53,
       "popularityRank": 61,
       "qualityDelta": -1,
-      "popularityDelta": -3
+      "popularityDelta": 0
     },
     {
-      "id": "38455885",
-      "titleCn": "渐染",
-      "titleKr": "젠란",
-      "url": "https://movie.douban.com/subject/38455885/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932446067.jpg",
+      "id": "35465012",
+      "titleCn": "南部档案",
+      "titleKr": "난부당안",
+      "url": "https://movie.douban.com/subject/35465012/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2915779333.jpg",
       "genres": [
-        "romance"
+        "hyundai"
       ],
-      "popularityScore": null,
+      "popularityScore": 20,
       "rating": 6.7,
-      "qualityRank": 53,
-      "popularityRank": null,
-      "qualityDelta": -1,
-      "popularityDelta": null
+      "qualityRank": 54,
+      "popularityRank": 88,
+      "qualityDelta": 5,
+      "popularityDelta": 0
     },
     {
       "id": "36352600",
@@ -898,7 +914,7 @@
       ],
       "popularityScore": 17,
       "rating": 6.7,
-      "qualityRank": 54,
+      "qualityRank": 55,
       "popularityRank": 77,
       "qualityDelta": -1,
       "popularityDelta": 0
@@ -914,7 +930,7 @@
       ],
       "popularityScore": null,
       "rating": 6.7,
-      "qualityRank": 55,
+      "qualityRank": 56,
       "popularityRank": null,
       "qualityDelta": -1,
       "popularityDelta": null
@@ -930,26 +946,10 @@
       ],
       "popularityScore": 8,
       "rating": 6.7,
-      "qualityRank": 56,
+      "qualityRank": 57,
       "popularityRank": 35,
       "qualityDelta": -1,
       "popularityDelta": 0
-    },
-    {
-      "id": "38245102",
-      "titleCn": "邻人可疑",
-      "titleKr": "린런커이",
-      "url": "https://movie.douban.com/subject/38245102/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935098755.jpg",
-      "genres": [
-        "suspense"
-      ],
-      "popularityScore": null,
-      "rating": 6.7,
-      "qualityRank": 57,
-      "popularityRank": null,
-      "qualityDelta": -1,
-      "popularityDelta": null
     },
     {
       "id": "36660844",
@@ -969,22 +969,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "35465012",
-      "titleCn": "南部档案",
-      "titleKr": "난부당안",
-      "url": "https://movie.douban.com/subject/35465012/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2915779333.jpg",
-      "genres": [
-        "hyundai"
-      ],
-      "popularityScore": 20,
-      "rating": 6.6,
-      "qualityRank": 59,
-      "popularityRank": 88,
-      "qualityDelta": 0,
-      "popularityDelta": 0
-    },
-    {
       "id": "36782155",
       "titleCn": "岁月有情时",
       "titleKr": "쑤이웨유칭스",
@@ -995,9 +979,9 @@
       ],
       "popularityScore": 5,
       "rating": 6.6,
-      "qualityRank": 60,
+      "qualityRank": 59,
       "popularityRank": 22,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1011,9 +995,9 @@
       ],
       "popularityScore": 10,
       "rating": 6.6,
-      "qualityRank": 61,
+      "qualityRank": 60,
       "popularityRank": 44,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1027,9 +1011,25 @@
       ],
       "popularityScore": 19,
       "rating": 6.5,
-      "qualityRank": 62,
+      "qualityRank": 61,
       "popularityRank": 83,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
+      "popularityDelta": 0
+    },
+    {
+      "id": "36481657",
+      "titleCn": "魅影神捕",
+      "titleKr": "메이잉선부",
+      "url": "https://movie.douban.com/subject/36481657/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936307508.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 11,
+      "rating": 6.5,
+      "qualityRank": 62,
+      "popularityRank": 48,
+      "qualityDelta": 2,
       "popularityDelta": 0
     },
     {
@@ -1049,22 +1049,6 @@
       "popularityDelta": null
     },
     {
-      "id": "36481657",
-      "titleCn": "魅影神捕",
-      "titleKr": "메이잉선부",
-      "url": "https://movie.douban.com/subject/36481657/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936307508.jpg",
-      "genres": [
-        "suspense"
-      ],
-      "popularityScore": 11,
-      "rating": 6.5,
-      "qualityRank": 64,
-      "popularityRank": 48,
-      "qualityDelta": 2,
-      "popularityDelta": 0
-    },
-    {
       "id": "36554061",
       "titleCn": "逐玉",
       "titleKr": "주위",
@@ -1076,9 +1060,9 @@
       ],
       "popularityScore": 1,
       "rating": 6.4,
-      "qualityRank": 65,
+      "qualityRank": 64,
       "popularityRank": 5,
-      "qualityDelta": -1,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1092,9 +1076,9 @@
       ],
       "popularityScore": 2,
       "rating": 6.4,
-      "qualityRank": 66,
+      "qualityRank": 65,
       "popularityRank": 9,
-      "qualityDelta": -1,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1108,9 +1092,9 @@
       ],
       "popularityScore": 4,
       "rating": 6.3,
-      "qualityRank": 67,
+      "qualityRank": 66,
       "popularityRank": 17,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1122,12 +1106,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 10,
+      "popularityScore": 9,
       "rating": 6.3,
-      "qualityRank": 68,
-      "popularityRank": 45,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 67,
+      "popularityRank": 40,
+      "qualityDelta": 1,
+      "popularityDelta": 5
     },
     {
       "id": "35496641",
@@ -1140,9 +1124,9 @@
       ],
       "popularityScore": 6,
       "rating": 6.3,
-      "qualityRank": 69,
+      "qualityRank": 68,
       "popularityRank": 27,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1156,9 +1140,9 @@
       ],
       "popularityScore": 14,
       "rating": 6.2,
-      "qualityRank": 70,
+      "qualityRank": 69,
       "popularityRank": 62,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1172,9 +1156,9 @@
       ],
       "popularityScore": 15,
       "rating": 6.2,
-      "qualityRank": 71,
+      "qualityRank": 70,
       "popularityRank": 67,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1188,9 +1172,9 @@
       ],
       "popularityScore": 14,
       "rating": 5.9,
-      "qualityRank": 72,
+      "qualityRank": 71,
       "popularityRank": 63,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1204,9 +1188,9 @@
       ],
       "popularityScore": 15,
       "rating": 5.9,
-      "qualityRank": 73,
+      "qualityRank": 72,
       "popularityRank": 68,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1220,9 +1204,9 @@
       ],
       "popularityScore": 18,
       "rating": 5.9,
-      "qualityRank": 74,
+      "qualityRank": 73,
       "popularityRank": 80,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1236,9 +1220,9 @@
       ],
       "popularityScore": 18,
       "rating": 5.8,
-      "qualityRank": 75,
+      "qualityRank": 74,
       "popularityRank": 81,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1252,10 +1236,10 @@
       ],
       "popularityScore": 13,
       "rating": 5.4,
-      "qualityRank": 76,
+      "qualityRank": 75,
       "popularityRank": 58,
-      "qualityDelta": 0,
-      "popularityDelta": 1
+      "qualityDelta": 1,
+      "popularityDelta": 0
     },
     {
       "id": "36455098",
@@ -1266,12 +1250,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 9,
+      "popularityScore": 10,
       "rating": 5.4,
-      "qualityRank": 77,
-      "popularityRank": 39,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 76,
+      "popularityRank": 45,
+      "qualityDelta": 1,
+      "popularityDelta": -6
     },
     {
       "id": "37096230",
@@ -1284,9 +1268,9 @@
       ],
       "popularityScore": 11,
       "rating": 5.0,
-      "qualityRank": 78,
+      "qualityRank": 77,
       "popularityRank": 49,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -1298,12 +1282,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 9,
+      "popularityScore": 5,
       "rating": null,
-      "popularityRank": 40,
+      "popularityRank": 23,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 17
     },
     {
       "id": "38407550",
@@ -1335,7 +1319,7 @@
       "popularityRank": 69,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 4
+      "popularityDelta": 0
     },
     {
       "id": "35633857",
@@ -1399,7 +1383,7 @@
       "popularityRank": 59,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "38364954",
@@ -1412,10 +1396,10 @@
       ],
       "popularityScore": 7,
       "rating": null,
-      "popularityRank": 31,
+      "popularityRank": 32,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "33379740",
@@ -1479,22 +1463,6 @@
       "popularityRank": 73,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": -4
-    },
-    {
-      "id": "38446752",
-      "titleCn": "再造宋骨",
-      "titleKr": "짜이짜오쏭구",
-      "url": "https://movie.douban.com/subject/38446752/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 19,
-      "rating": null,
-      "popularityRank": 84,
-      "qualityRank": null,
-      "qualityDelta": null,
       "popularityDelta": 0
     },
     {
@@ -1546,6 +1514,22 @@
       "popularityDelta": null
     },
     {
+      "id": "39034317",
+      "titleCn": "成化犁庭第一季：初代伐酋",
+      "titleKr": "청화리팅디이지：추다이파추",
+      "url": "https://movie.douban.com/subject/39034317/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
       "id": "38393455",
       "titleCn": "我在大明那些年2：永乐篇上",
       "titleKr": "워짜이다밍나셰녠2：융러폔상",
@@ -1574,6 +1558,22 @@
       "popularityScore": 12,
       "rating": null,
       "popularityRank": 56,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38446752",
+      "titleCn": "再造宋骨",
+      "titleKr": "짜이짜오쏭구",
+      "url": "https://movie.douban.com/subject/38446752/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 84,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1621,10 +1621,10 @@
       ],
       "popularityScore": 5,
       "rating": null,
-      "popularityRank": 23,
+      "popularityRank": 24,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "38574242",
@@ -1797,10 +1797,10 @@
       ],
       "popularityScore": 7,
       "rating": null,
-      "popularityRank": 32,
+      "popularityRank": 33,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "27169969",
@@ -1864,7 +1864,7 @@
       "popularityRank": 60,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "3008787",
