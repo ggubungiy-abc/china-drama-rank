@@ -1,0 +1,362 @@
+{
+  "updatedAt": "2026-12-04T05:55:48+09:00",
+  "checkedAt": "2026-12-04T05:55:48+09:00",
+  "year": "2026",
+  "status": "partial",
+  "failedSources": [
+    "현대극·현실주의(인기)",
+    "역사극(평점)",
+    "역사극(인기)",
+    "로맨스(평점)",
+    "로맨스(인기)",
+    "무협·고장극(평점)",
+    "무협·고장극(인기)",
+    "서스펜스·추리(평점)",
+    "서스펜스·추리(인기)"
+  ],
+  "source": "douban",
+  "genres": [
+    {
+      "id": "hyundai",
+      "label": "현대극·현실주의"
+    },
+    {
+      "id": "yeoksa",
+      "label": "역사극"
+    },
+    {
+      "id": "romance",
+      "label": "로맨스"
+    },
+    {
+      "id": "muhyeop",
+      "label": "무협·고장극"
+    },
+    {
+      "id": "suspense",
+      "label": "서스펜스·추리"
+    }
+  ],
+  "items": [
+    {
+      "id": "36155236",
+      "titleCn": "伟大的长征",
+      "titleKr": "웨이다더창정",
+      "url": "https://movie.douban.com/subject/36155236/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936465959.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.8,
+      "qualityRank": 1,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36317421",
+      "titleCn": "太平年",
+      "titleKr": "타이핑녠",
+      "url": "https://movie.douban.com/subject/36317421/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2926587194.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.8,
+      "qualityRank": 2,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "35424715",
+      "titleCn": "生命树",
+      "titleKr": "성밍수",
+      "url": "https://movie.douban.com/subject/35424715/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2929427616.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.4,
+      "qualityRank": 3,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "39029178",
+      "titleCn": "一昭成名",
+      "titleKr": "이자오청밍",
+      "url": "https://movie.douban.com/subject/39029178/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937268373.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.4,
+      "qualityRank": 4,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "35517044",
+      "titleCn": "低智商犯罪",
+      "titleKr": "디즈상판쭈이",
+      "url": "https://movie.douban.com/subject/35517044/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932040107.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.2,
+      "qualityRank": 5,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "35295564",
+      "titleCn": "主角",
+      "titleKr": "주줴",
+      "url": "https://movie.douban.com/subject/35295564/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932204747.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.2,
+      "qualityRank": 6,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36675942",
+      "titleCn": "小城良方",
+      "titleKr": "샤오청량팡",
+      "url": "https://movie.douban.com/subject/36675942/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936709341.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.1,
+      "qualityRank": 7,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36866390",
+      "titleCn": "危险关系",
+      "titleKr": "웨이셴관시",
+      "url": "https://movie.douban.com/subject/36866390/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931068376.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.1,
+      "qualityRank": 8,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "38545320",
+      "titleCn": "砚边青梅",
+      "titleKr": "옌볜칭메이",
+      "url": "https://movie.douban.com/subject/38545320/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933895922.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 8.1,
+      "qualityRank": 9,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36689621",
+      "titleCn": "今天是太阳雨",
+      "titleKr": "진톈스타이양위",
+      "url": "https://movie.douban.com/subject/36689621/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935903589.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.9,
+      "qualityRank": 10,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "37070283",
+      "titleCn": "正义女神",
+      "titleKr": "정이뉘선",
+      "url": "https://movie.douban.com/subject/37070283/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930670896.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.9,
+      "qualityRank": 11,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "37296949",
+      "titleCn": "蒸蒸日上",
+      "titleKr": "정정르상",
+      "url": "https://movie.douban.com/subject/37296949/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936476679.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.8,
+      "qualityRank": 12,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "37560173",
+      "titleCn": "余红旧事",
+      "titleKr": "위홍주스",
+      "url": "https://movie.douban.com/subject/37560173/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936223841.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.8,
+      "qualityRank": 13,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36722339",
+      "titleCn": "夜色正浓",
+      "titleKr": "예써정농",
+      "url": "https://movie.douban.com/subject/36722339/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2929668751.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.7,
+      "qualityRank": 14,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "38201023",
+      "titleCn": "爱我万岁1",
+      "titleKr": "아이워완쑤이1",
+      "url": "https://movie.douban.com/subject/38201023/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929958503.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.7,
+      "qualityRank": 15,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36449295",
+      "titleCn": "兰香如故",
+      "titleKr": "란샹루구",
+      "url": "https://movie.douban.com/subject/36449295/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933527614.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.6,
+      "qualityRank": 16,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36624136",
+      "titleCn": "悬案",
+      "titleKr": "쉬안안",
+      "url": "https://movie.douban.com/subject/36624136/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933759962.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.6,
+      "qualityRank": 17,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "36675848",
+      "titleCn": "问心2",
+      "titleKr": "원신2",
+      "url": "https://movie.douban.com/subject/36675848/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933401946.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.5,
+      "qualityRank": 18,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "38481525",
+      "titleCn": "日薪一万，我在博物馆值夜班",
+      "titleKr": "르신이완，워짜이보우관즈예반",
+      "url": "https://movie.douban.com/subject/38481525/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932597100.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.5,
+      "qualityRank": 19,
+      "popularityRank": null,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "37042229",
+      "titleCn": "醉梦",
+      "titleKr": "쭈이멍",
+      "url": "https://movie.douban.com/subject/37042229/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936594830.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": null,
+      "rating": 7.4,
+      "qualityRank": 20,
+      "popularityRank": null,
+      "qualityDelta": 1,
+      "popularityDelta": null
+    }
+  ]
+}
