@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-06T11:10:14+09:00",
-  "checkedAt": "2026-12-06T11:10:14+09:00",
+  "updatedAt": "2026-12-07T11:21:11+09:00",
+  "checkedAt": "2026-12-07T11:21:11+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -645,22 +645,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "37066824",
-      "titleCn": "你好1983",
-      "titleKr": "니하오1983",
-      "url": "https://movie.douban.com/subject/37066824/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931005230.jpg",
-      "genres": [
-        "romance"
-      ],
-      "popularityScore": 17,
-      "rating": 6.9,
-      "qualityRank": 39,
-      "popularityRank": 76,
-      "qualityDelta": 0,
-      "popularityDelta": 0
-    },
-    {
       "id": "35633767",
       "titleCn": "佳偶天成",
       "titleKr": "자어우톈청",
@@ -671,9 +655,25 @@
       ],
       "popularityScore": 16,
       "rating": 6.9,
-      "qualityRank": 40,
+      "qualityRank": 39,
       "popularityRank": 72,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
+      "popularityDelta": 0
+    },
+    {
+      "id": "37066824",
+      "titleCn": "你好1983",
+      "titleKr": "니하오1983",
+      "url": "https://movie.douban.com/subject/37066824/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931005230.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 17,
+      "rating": 6.9,
+      "qualityRank": 40,
+      "popularityRank": 76,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1338,6 +1338,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38192991",
+      "titleCn": "征途",
+      "titleKr": "정투",
+      "url": "https://movie.douban.com/subject/38192991/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 13,
+      "rating": null,
+      "popularityRank": 59,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38242967",
       "titleCn": "冒姓琅琊3",
       "titleKr": "마오싱랑야3",
@@ -1370,17 +1386,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "38192991",
-      "titleCn": "征途",
-      "titleKr": "정투",
-      "url": "https://movie.douban.com/subject/38192991/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
+      "id": "35937225",
+      "titleCn": "九个弹孔",
+      "titleKr": "주거단콩",
+      "url": "https://movie.douban.com/subject/35937225/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 13,
+      "popularityScore": 12,
       "rating": null,
-      "popularityRank": 59,
+      "popularityRank": 54,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1397,22 +1413,6 @@
       "popularityScore": 14,
       "rating": null,
       "popularityRank": 64,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "35937225",
-      "titleCn": "九个弹孔",
-      "titleKr": "주거단콩",
-      "url": "https://movie.douban.com/subject/35937225/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1503,22 +1503,6 @@
       "titleKr": "청화리팅디얼지：왕즈싸오쉐",
       "url": "https://movie.douban.com/subject/39034318/",
       "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381982.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "39010382",
-      "titleCn": "诗行万里长征路",
-      "titleKr": "스항완리창정루",
-      "url": "https://movie.douban.com/subject/39010382/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937005989.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1667,28 +1651,12 @@
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 19,
+      "popularityScore": 18,
       "rating": null,
-      "popularityRank": 85,
+      "popularityRank": 82,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38481804",
-      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
-      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
-      "url": "https://movie.douban.com/subject/38481804/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 10,
-      "rating": null,
-      "popularityRank": 47,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 3
     },
     {
       "id": "38563790",
@@ -1723,6 +1691,22 @@
       "popularityDelta": null
     },
     {
+      "id": "39106807",
+      "titleCn": "我的师兄叫董天宝",
+      "titleKr": "워더스슝자오동톈바오",
+      "url": "https://movie.douban.com/subject/39106807/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937986321.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
+    },
+    {
       "id": "37014529",
       "titleCn": "人间惊鸿客",
       "titleKr": "런젠징홍커",
@@ -1734,6 +1718,22 @@
       "popularityScore": 2,
       "rating": null,
       "popularityRank": 10,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "37529635",
+      "titleCn": "仙剑三·生情",
+      "titleKr": "셴젠싼·성칭",
+      "url": "https://movie.douban.com/subject/37529635/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928836850.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 3,
+      "rating": null,
+      "popularityRank": 15,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1771,6 +1771,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38481804",
+      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
+      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
+      "url": "https://movie.douban.com/subject/38481804/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 47,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38383286",
       "titleCn": "剑归",
       "titleKr": "젠구이",
@@ -1798,38 +1814,6 @@
       "popularityScore": 17,
       "rating": null,
       "popularityRank": 79,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "39106807",
-      "titleCn": "我的师兄叫董天宝",
-      "titleKr": "워더스슝자오동톈바오",
-      "url": "https://movie.douban.com/subject/39106807/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937986321.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "37529635",
-      "titleCn": "仙剑三·生情",
-      "titleKr": "셴젠싼·성칭",
-      "url": "https://movie.douban.com/subject/37529635/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928836850.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 3,
-      "rating": null,
-      "popularityRank": 15,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1955,12 +1939,12 @@
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 18,
+      "popularityScore": 19,
       "rating": null,
-      "popularityRank": 82,
+      "popularityRank": 85,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -3
     },
     {
       "id": "38646779",
