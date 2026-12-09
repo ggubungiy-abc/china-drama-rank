@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T16:01:38+09:00",
-  "checkedAt": "2026-12-08T16:01:38+09:00",
+  "updatedAt": "2026-12-09T14:24:10+09:00",
+  "checkedAt": "2026-12-09T14:24:10+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -43,7 +43,7 @@
       "qualityRank": 1,
       "popularityRank": 6,
       "qualityDelta": 0,
-      "popularityDelta": 5
+      "popularityDelta": 0
     },
     {
       "id": "36317421",
@@ -108,7 +108,7 @@
       "qualityRank": 5,
       "popularityRank": 11,
       "qualityDelta": 0,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "35295564",
@@ -140,7 +140,7 @@
       "qualityRank": 7,
       "popularityRank": 7,
       "qualityDelta": 0,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "36866390",
@@ -287,7 +287,7 @@
       "qualityRank": 16,
       "popularityRank": 8,
       "qualityDelta": 0,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "36624136",
@@ -304,7 +304,7 @@
       "qualityRank": 17,
       "popularityRank": 12,
       "qualityDelta": 0,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "36675848",
@@ -339,6 +339,22 @@
       "popularityDelta": null
     },
     {
+      "id": "38187549",
+      "titleCn": "冒姓琅琊2",
+      "titleKr": "마오싱랑야2",
+      "url": "https://movie.douban.com/subject/38187549/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930835130.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 9,
+      "rating": 7.5,
+      "qualityRank": 20,
+      "popularityRank": 39,
+      "qualityDelta": null,
+      "popularityDelta": 2
+    },
+    {
       "id": "38365129",
       "titleCn": "画梦录",
       "titleKr": "화멍루",
@@ -349,9 +365,9 @@
       ],
       "popularityScore": 13,
       "rating": 7.5,
-      "qualityRank": 20,
+      "qualityRank": 21,
       "popularityRank": 56,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -365,9 +381,9 @@
       ],
       "popularityScore": 13,
       "rating": 7.4,
-      "qualityRank": 21,
+      "qualityRank": 22,
       "popularityRank": 57,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -381,9 +397,9 @@
       ],
       "popularityScore": 12,
       "rating": 7.4,
-      "qualityRank": 22,
+      "qualityRank": 23,
       "popularityRank": 52,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -397,9 +413,9 @@
       ],
       "popularityScore": null,
       "rating": 7.4,
-      "qualityRank": 23,
+      "qualityRank": 24,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -411,12 +427,28 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 7,
+      "popularityScore": 8,
       "rating": 7.3,
-      "qualityRank": 24,
-      "popularityRank": 29,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 25,
+      "popularityRank": 33,
+      "qualityDelta": -1,
+      "popularityDelta": -4
+    },
+    {
+      "id": "38242967",
+      "titleCn": "冒姓琅琊3",
+      "titleKr": "마오싱랑야3",
+      "url": "https://movie.douban.com/subject/38242967/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931809667.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 10,
+      "rating": 7.3,
+      "qualityRank": 26,
+      "popularityRank": 43,
+      "qualityDelta": null,
+      "popularityDelta": 3
     },
     {
       "id": "36514978",
@@ -429,10 +461,10 @@
       ],
       "popularityScore": 7,
       "rating": 7.3,
-      "qualityRank": 25,
-      "popularityRank": 30,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 27,
+      "popularityRank": 29,
+      "qualityDelta": -2,
+      "popularityDelta": 1
     },
     {
       "id": "37297001",
@@ -445,9 +477,9 @@
       ],
       "popularityScore": 5,
       "rating": 7.3,
-      "qualityRank": 26,
+      "qualityRank": 28,
       "popularityRank": 22,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -461,9 +493,9 @@
       ],
       "popularityScore": 4,
       "rating": 7.3,
-      "qualityRank": 27,
+      "qualityRank": 29,
       "popularityRank": 16,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -477,9 +509,9 @@
       ],
       "popularityScore": 12,
       "rating": 7.3,
-      "qualityRank": 28,
+      "qualityRank": 30,
       "popularityRank": 53,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -493,9 +525,9 @@
       ],
       "popularityScore": 16,
       "rating": 7.3,
-      "qualityRank": 29,
+      "qualityRank": 31,
       "popularityRank": 71,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -509,9 +541,9 @@
       ],
       "popularityScore": 15,
       "rating": 7.2,
-      "qualityRank": 30,
+      "qualityRank": 32,
       "popularityRank": 66,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -525,9 +557,9 @@
       ],
       "popularityScore": null,
       "rating": 7.2,
-      "qualityRank": 31,
+      "qualityRank": 33,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -541,10 +573,10 @@
       ],
       "popularityScore": 10,
       "rating": 7.1,
-      "qualityRank": 32,
-      "popularityRank": 43,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 34,
+      "popularityRank": 44,
+      "qualityDelta": -2,
+      "popularityDelta": -1
     },
     {
       "id": "36576514",
@@ -557,10 +589,10 @@
       ],
       "popularityScore": 7,
       "rating": 7.1,
-      "qualityRank": 33,
-      "popularityRank": 31,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 35,
+      "popularityRank": 30,
+      "qualityDelta": -2,
+      "popularityDelta": 1
     },
     {
       "id": "36310054",
@@ -574,9 +606,9 @@
       ],
       "popularityScore": 1,
       "rating": 7.0,
-      "qualityRank": 34,
+      "qualityRank": 36,
       "popularityRank": 3,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -591,10 +623,10 @@
       ],
       "popularityScore": 2,
       "rating": 7.0,
-      "qualityRank": 35,
+      "qualityRank": 37,
       "popularityRank": 9,
-      "qualityDelta": 0,
-      "popularityDelta": -1
+      "qualityDelta": -2,
+      "popularityDelta": 0
     },
     {
       "id": "38456706",
@@ -607,9 +639,9 @@
       ],
       "popularityScore": null,
       "rating": 7.0,
-      "qualityRank": 36,
+      "qualityRank": 38,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -623,9 +655,9 @@
       ],
       "popularityScore": null,
       "rating": 7.0,
-      "qualityRank": 37,
+      "qualityRank": 39,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -639,9 +671,9 @@
       ],
       "popularityScore": 8,
       "rating": 6.9,
-      "qualityRank": 38,
+      "qualityRank": 40,
       "popularityRank": 34,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -655,9 +687,9 @@
       ],
       "popularityScore": 16,
       "rating": 6.9,
-      "qualityRank": 39,
+      "qualityRank": 41,
       "popularityRank": 72,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -671,9 +703,9 @@
       ],
       "popularityScore": 17,
       "rating": 6.9,
-      "qualityRank": 40,
+      "qualityRank": 42,
       "popularityRank": 76,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -687,9 +719,9 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 41,
+      "qualityRank": 43,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -703,9 +735,9 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 42,
+      "qualityRank": 44,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -719,9 +751,9 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 43,
+      "qualityRank": 45,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -736,9 +768,9 @@
       ],
       "popularityScore": 6,
       "rating": 6.8,
-      "qualityRank": 44,
+      "qualityRank": 46,
       "popularityRank": 25,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -752,10 +784,10 @@
       ],
       "popularityScore": 9,
       "rating": 6.8,
-      "qualityRank": 45,
-      "popularityRank": 39,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 47,
+      "popularityRank": 40,
+      "qualityDelta": -2,
+      "popularityDelta": -1
     },
     {
       "id": "35321975",
@@ -768,9 +800,9 @@
       ],
       "popularityScore": 20,
       "rating": 6.8,
-      "qualityRank": 46,
+      "qualityRank": 48,
       "popularityRank": 86,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -784,9 +816,9 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 47,
+      "qualityRank": 49,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -800,9 +832,9 @@
       ],
       "popularityScore": 1,
       "rating": 6.8,
-      "qualityRank": 48,
+      "qualityRank": 50,
       "popularityRank": 4,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -816,9 +848,9 @@
       ],
       "popularityScore": 20,
       "rating": 6.8,
-      "qualityRank": 49,
+      "qualityRank": 51,
       "popularityRank": 87,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -832,9 +864,9 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 50,
+      "qualityRank": 52,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -848,9 +880,9 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 51,
+      "qualityRank": 53,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -865,10 +897,10 @@
       ],
       "popularityScore": 3,
       "rating": 6.7,
-      "qualityRank": 52,
+      "qualityRank": 54,
       "popularityRank": 13,
-      "qualityDelta": 0,
-      "popularityDelta": 1
+      "qualityDelta": -2,
+      "popularityDelta": 0
     },
     {
       "id": "35929169",
@@ -881,9 +913,9 @@
       ],
       "popularityScore": 14,
       "rating": 6.7,
-      "qualityRank": 53,
+      "qualityRank": 55,
       "popularityRank": 61,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -897,9 +929,9 @@
       ],
       "popularityScore": 20,
       "rating": 6.7,
-      "qualityRank": 54,
+      "qualityRank": 56,
       "popularityRank": 88,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -914,9 +946,9 @@
       ],
       "popularityScore": 17,
       "rating": 6.7,
-      "qualityRank": 55,
+      "qualityRank": 57,
       "popularityRank": 77,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -930,9 +962,9 @@
       ],
       "popularityScore": null,
       "rating": 6.7,
-      "qualityRank": 56,
+      "qualityRank": 58,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -946,9 +978,9 @@
       ],
       "popularityScore": 8,
       "rating": 6.7,
-      "qualityRank": 57,
+      "qualityRank": 59,
       "popularityRank": 35,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -962,9 +994,9 @@
       ],
       "popularityScore": 4,
       "rating": 6.6,
-      "qualityRank": 58,
+      "qualityRank": 60,
       "popularityRank": 17,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -979,9 +1011,9 @@
       ],
       "popularityScore": 6,
       "rating": 6.6,
-      "qualityRank": 59,
+      "qualityRank": 61,
       "popularityRank": 26,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -995,9 +1027,9 @@
       ],
       "popularityScore": 5,
       "rating": 6.6,
-      "qualityRank": 60,
+      "qualityRank": 62,
       "popularityRank": 23,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1011,10 +1043,10 @@
       ],
       "popularityScore": 10,
       "rating": 6.6,
-      "qualityRank": 61,
-      "popularityRank": 44,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 63,
+      "popularityRank": 45,
+      "qualityDelta": -2,
+      "popularityDelta": -1
     },
     {
       "id": "35861007",
@@ -1027,9 +1059,9 @@
       ],
       "popularityScore": 19,
       "rating": 6.5,
-      "qualityRank": 62,
+      "qualityRank": 64,
       "popularityRank": 83,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1043,9 +1075,9 @@
       ],
       "popularityScore": 11,
       "rating": 6.5,
-      "qualityRank": 63,
+      "qualityRank": 65,
       "popularityRank": 48,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1059,9 +1091,9 @@
       ],
       "popularityScore": null,
       "rating": 6.5,
-      "qualityRank": 64,
+      "qualityRank": 66,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -1076,9 +1108,9 @@
       ],
       "popularityScore": 1,
       "rating": 6.4,
-      "qualityRank": 65,
+      "qualityRank": 67,
       "popularityRank": 5,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1092,10 +1124,10 @@
       ],
       "popularityScore": 3,
       "rating": 6.4,
-      "qualityRank": 66,
+      "qualityRank": 68,
       "popularityRank": 14,
-      "qualityDelta": 0,
-      "popularityDelta": -5
+      "qualityDelta": -2,
+      "popularityDelta": 0
     },
     {
       "id": "37234503",
@@ -1108,9 +1140,9 @@
       ],
       "popularityScore": 4,
       "rating": 6.3,
-      "qualityRank": 67,
+      "qualityRank": 69,
       "popularityRank": 18,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1124,10 +1156,10 @@
       ],
       "popularityScore": 9,
       "rating": 6.3,
-      "qualityRank": 68,
-      "popularityRank": 40,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 70,
+      "popularityRank": 41,
+      "qualityDelta": -2,
+      "popularityDelta": -1
     },
     {
       "id": "35496641",
@@ -1140,9 +1172,9 @@
       ],
       "popularityScore": 6,
       "rating": 6.3,
-      "qualityRank": 69,
+      "qualityRank": 71,
       "popularityRank": 27,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1156,9 +1188,9 @@
       ],
       "popularityScore": 14,
       "rating": 6.2,
-      "qualityRank": 70,
+      "qualityRank": 72,
       "popularityRank": 62,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1172,9 +1204,9 @@
       ],
       "popularityScore": 15,
       "rating": 6.2,
-      "qualityRank": 71,
+      "qualityRank": 73,
       "popularityRank": 67,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1188,9 +1220,9 @@
       ],
       "popularityScore": 14,
       "rating": 5.9,
-      "qualityRank": 72,
+      "qualityRank": 74,
       "popularityRank": 63,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1204,9 +1236,9 @@
       ],
       "popularityScore": 15,
       "rating": 5.9,
-      "qualityRank": 73,
+      "qualityRank": 75,
       "popularityRank": 68,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1220,9 +1252,9 @@
       ],
       "popularityScore": 18,
       "rating": 5.9,
-      "qualityRank": 74,
+      "qualityRank": 76,
       "popularityRank": 80,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1236,9 +1268,9 @@
       ],
       "popularityScore": 18,
       "rating": 5.8,
-      "qualityRank": 75,
+      "qualityRank": 77,
       "popularityRank": 81,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1252,9 +1284,9 @@
       ],
       "popularityScore": 13,
       "rating": 5.4,
-      "qualityRank": 76,
+      "qualityRank": 78,
       "popularityRank": 58,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1268,10 +1300,10 @@
       ],
       "popularityScore": 10,
       "rating": 5.4,
-      "qualityRank": 77,
-      "popularityRank": 45,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 79,
+      "popularityRank": 46,
+      "qualityDelta": -2,
+      "popularityDelta": -1
     },
     {
       "id": "37096230",
@@ -1284,9 +1316,9 @@
       ],
       "popularityScore": 11,
       "rating": 5.0,
-      "qualityRank": 78,
+      "qualityRank": 80,
       "popularityRank": 49,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -1354,33 +1386,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "38242967",
-      "titleCn": "冒姓琅琊3",
-      "titleKr": "마오싱랑야3",
-      "url": "https://movie.douban.com/subject/38242967/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931809667.jpg",
+      "id": "35937225",
+      "titleCn": "九个弹孔",
+      "titleKr": "주거단콩",
+      "url": "https://movie.douban.com/subject/35937225/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 10,
+      "popularityScore": 12,
       "rating": null,
-      "popularityRank": 46,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38187549",
-      "titleCn": "冒姓琅琊2",
-      "titleKr": "마오싱랑야2",
-      "url": "https://movie.douban.com/subject/38187549/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930835130.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 9,
-      "rating": null,
-      "popularityRank": 41,
+      "popularityRank": 54,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1402,38 +1418,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "35937225",
-      "titleCn": "九个弹孔",
-      "titleKr": "주거단콩",
-      "url": "https://movie.douban.com/subject/35937225/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "39034317",
-      "titleCn": "成化犁庭第一季：初代伐酋",
-      "titleKr": "청화리팅디이지：추다이파추",
-      "url": "https://movie.douban.com/subject/39034317/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
       "id": "38364954",
       "titleCn": "乘风游",
       "titleKr": "청펑유",
@@ -1444,10 +1428,10 @@
       ],
       "popularityScore": 7,
       "rating": null,
-      "popularityRank": 32,
+      "popularityRank": 31,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "37317465",
@@ -1526,8 +1510,24 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
+    },
+    {
+      "id": "39034317",
+      "titleCn": "成化犁庭第一季：初代伐酋",
+      "titleKr": "청화리팅디이지：추다이파추",
+      "url": "https://movie.douban.com/subject/39034317/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "4922839",
@@ -1607,8 +1607,8 @@
       "rating": null,
       "popularityRank": 89,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38544860",
@@ -1643,22 +1643,6 @@
       "popularityDelta": null
     },
     {
-      "id": "39010151",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
-      "url": "https://movie.douban.com/subject/39010151/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 17,
-      "rating": null,
-      "popularityRank": 79,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 3
-    },
-    {
       "id": "39083130",
       "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
       "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
@@ -1675,27 +1659,27 @@
       "popularityDelta": null
     },
     {
+      "id": "39010151",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
+      "url": "https://movie.douban.com/subject/39010151/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 79,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "39106807",
       "titleCn": "我的师兄叫董天宝",
       "titleKr": "워더스슝자오동톈바오",
       "url": "https://movie.douban.com/subject/39106807/",
       "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937986321.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "39056275",
-      "titleCn": "末法道士第一季",
-      "titleKr": "모파다오스디이지",
-      "url": "https://movie.douban.com/subject/39056275/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937576810.jpg",
       "genres": [
         "muhyeop"
       ],
@@ -1723,18 +1707,34 @@
       "popularityDelta": 0
     },
     {
-      "id": "38563790",
-      "titleCn": "一剑星河渡",
-      "titleKr": "이젠싱허두",
-      "url": "https://movie.douban.com/subject/38563790/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460793.jpg",
+      "id": "38481804",
+      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
+      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
+      "url": "https://movie.douban.com/subject/38481804/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 20,
+      "popularityScore": 10,
       "rating": null,
-      "popularityRank": 90,
+      "popularityRank": 47,
       "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "39056275",
+      "titleCn": "末法道士第一季",
+      "titleKr": "모파다오스디이지",
+      "url": "https://movie.douban.com/subject/39056275/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937576810.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
     },
@@ -1781,26 +1781,10 @@
       ],
       "popularityScore": 7,
       "rating": null,
-      "popularityRank": 33,
+      "popularityRank": 32,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38481804",
-      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
-      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
-      "url": "https://movie.douban.com/subject/38481804/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 10,
-      "rating": null,
-      "popularityRank": 47,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "38383286",
@@ -1832,7 +1816,23 @@
       "popularityRank": 74,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 5
+      "popularityDelta": 0
+    },
+    {
+      "id": "38563790",
+      "titleCn": "一剑星河渡",
+      "titleKr": "이젠싱허두",
+      "url": "https://movie.douban.com/subject/38563790/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460793.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 90,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38215992",
@@ -1912,7 +1912,7 @@
       "popularityRank": 65,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 5
+      "popularityDelta": 0
     },
     {
       "id": "38384949",
@@ -1928,7 +1928,7 @@
       "popularityRank": 70,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 4
+      "popularityDelta": 0
     },
     {
       "id": "38186886",
@@ -1944,7 +1944,7 @@
       "popularityRank": 82,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 3
+      "popularityDelta": 0
     },
     {
       "id": "38646779",
@@ -1960,7 +1960,7 @@
       "popularityRank": 85,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 5
+      "popularityDelta": 0
     }
   ]
 }
