@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T19:48:53+09:00",
-  "checkedAt": "2026-12-11T19:48:53+09:00",
+  "updatedAt": "2026-12-12T19:54:46+09:00",
+  "checkedAt": "2026-12-12T19:54:46+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -75,7 +75,7 @@
       "rating": 8.4,
       "qualityRank": 3,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -91,7 +91,7 @@
       "rating": 8.4,
       "qualityRank": 4,
       "popularityRank": 2,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -189,7 +189,7 @@
       "qualityRank": 10,
       "popularityRank": 16,
       "qualityDelta": 0,
-      "popularityDelta": 5
+      "popularityDelta": 0
     },
     {
       "id": "37296949",
@@ -323,6 +323,23 @@
       "popularityDelta": null
     },
     {
+      "id": "32581224",
+      "titleCn": "我的鸵鸟先生",
+      "titleKr": "워더퉈냐오셴성",
+      "url": "https://movie.douban.com/subject/32581224/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934638230.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": null,
+      "rating": 7.5,
+      "qualityRank": 19,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
       "id": "38481525",
       "titleCn": "日薪一万，我在博物馆值夜班",
       "titleKr": "르신이완，워짜이보우관즈예반",
@@ -333,26 +350,9 @@
       ],
       "popularityScore": null,
       "rating": 7.5,
-      "qualityRank": 19,
-      "popularityRank": null,
-      "qualityDelta": 0,
-      "popularityDelta": null
-    },
-    {
-      "id": "38189883",
-      "titleCn": "一家三口在同班",
-      "titleKr": "이자싼커우짜이통반",
-      "url": "https://movie.douban.com/subject/38189883/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2929472505.jpg",
-      "genres": [
-        "hyundai",
-        "romance"
-      ],
-      "popularityScore": null,
-      "rating": 7.5,
       "qualityRank": 20,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -368,8 +368,24 @@
       "rating": 7.5,
       "qualityRank": 21,
       "popularityRank": 39,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
+    },
+    {
+      "id": "38189883",
+      "titleCn": "一家三口在同班",
+      "titleKr": "이자싼커우짜이통반",
+      "url": "https://movie.douban.com/subject/38189883/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2929472505.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": null,
+      "rating": 7.5,
+      "qualityRank": 22,
+      "popularityRank": null,
+      "qualityDelta": -2,
+      "popularityDelta": null
     },
     {
       "id": "38365129",
@@ -382,9 +398,9 @@
       ],
       "popularityScore": 13,
       "rating": 7.5,
-      "qualityRank": 22,
+      "qualityRank": 23,
       "popularityRank": 56,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -398,9 +414,9 @@
       ],
       "popularityScore": 13,
       "rating": 7.4,
-      "qualityRank": 23,
+      "qualityRank": 24,
       "popularityRank": 57,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -414,10 +430,26 @@
       ],
       "popularityScore": 12,
       "rating": 7.4,
-      "qualityRank": 24,
+      "qualityRank": 25,
       "popularityRank": 52,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": 0
+    },
+    {
+      "id": "38112245",
+      "titleCn": "鱼群跟着游向陆地",
+      "titleKr": "위췬건저유샹루디",
+      "url": "https://movie.douban.com/subject/38112245/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930450004.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": null,
+      "rating": 7.4,
+      "qualityRank": 26,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     },
     {
       "id": "36883114",
@@ -430,9 +462,9 @@
       ],
       "popularityScore": 8,
       "rating": 7.3,
-      "qualityRank": 25,
+      "qualityRank": 27,
       "popularityRank": 33,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -447,9 +479,9 @@
       ],
       "popularityScore": 10,
       "rating": 7.3,
-      "qualityRank": 26,
+      "qualityRank": 28,
       "popularityRank": 43,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -463,9 +495,9 @@
       ],
       "popularityScore": 7,
       "rating": 7.3,
-      "qualityRank": 27,
+      "qualityRank": 29,
       "popularityRank": 29,
-      "qualityDelta": 0,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -480,10 +512,10 @@
       ],
       "popularityScore": null,
       "rating": 7.3,
-      "qualityRank": 28,
+      "qualityRank": 30,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": -2,
+      "popularityDelta": null
     },
     {
       "id": "37297001",
@@ -496,10 +528,10 @@
       ],
       "popularityScore": 5,
       "rating": 7.3,
-      "qualityRank": 29,
+      "qualityRank": 31,
       "popularityRank": 21,
-      "qualityDelta": -1,
-      "popularityDelta": 1
+      "qualityDelta": -2,
+      "popularityDelta": 0
     },
     {
       "id": "36566053",
@@ -512,10 +544,10 @@
       ],
       "popularityScore": 4,
       "rating": 7.3,
-      "qualityRank": 30,
+      "qualityRank": 32,
       "popularityRank": 17,
-      "qualityDelta": -1,
-      "popularityDelta": -1
+      "qualityDelta": -2,
+      "popularityDelta": 0
     },
     {
       "id": "37317021",
@@ -528,9 +560,9 @@
       ],
       "popularityScore": 12,
       "rating": 7.3,
-      "qualityRank": 31,
+      "qualityRank": 33,
       "popularityRank": 53,
-      "qualityDelta": -1,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -544,9 +576,9 @@
       ],
       "popularityScore": 16,
       "rating": 7.3,
-      "qualityRank": 32,
+      "qualityRank": 34,
       "popularityRank": 71,
-      "qualityDelta": -1,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -560,9 +592,9 @@
       ],
       "popularityScore": 15,
       "rating": 7.2,
-      "qualityRank": 33,
+      "qualityRank": 35,
       "popularityRank": 66,
-      "qualityDelta": -1,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -576,9 +608,9 @@
       ],
       "popularityScore": null,
       "rating": 7.2,
-      "qualityRank": 34,
+      "qualityRank": 36,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -592,9 +624,9 @@
       ],
       "popularityScore": null,
       "rating": 7.2,
-      "qualityRank": 35,
+      "qualityRank": 37,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": -2,
       "popularityDelta": null
     },
     {
@@ -608,9 +640,9 @@
       ],
       "popularityScore": 11,
       "rating": 7.1,
-      "qualityRank": 36,
+      "qualityRank": 38,
       "popularityRank": 47,
-      "qualityDelta": -1,
+      "qualityDelta": -2,
       "popularityDelta": 0
     },
     {
@@ -624,10 +656,10 @@
       ],
       "popularityScore": null,
       "rating": 7.1,
-      "qualityRank": 37,
+      "qualityRank": 39,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": -2,
+      "popularityDelta": null
     },
     {
       "id": "36576514",
@@ -640,7 +672,7 @@
       ],
       "popularityScore": 7,
       "rating": 7.1,
-      "qualityRank": 38,
+      "qualityRank": 40,
       "popularityRank": 30,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -657,7 +689,7 @@
       ],
       "popularityScore": 1,
       "rating": 7.0,
-      "qualityRank": 39,
+      "qualityRank": 41,
       "popularityRank": 3,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -674,7 +706,7 @@
       ],
       "popularityScore": 2,
       "rating": 7.0,
-      "qualityRank": 40,
+      "qualityRank": 42,
       "popularityRank": 9,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -690,7 +722,7 @@
       ],
       "popularityScore": null,
       "rating": 7.0,
-      "qualityRank": 41,
+      "qualityRank": 43,
       "popularityRank": null,
       "qualityDelta": -2,
       "popularityDelta": null
@@ -706,7 +738,7 @@
       ],
       "popularityScore": null,
       "rating": 7.0,
-      "qualityRank": 42,
+      "qualityRank": 44,
       "popularityRank": null,
       "qualityDelta": -2,
       "popularityDelta": null
@@ -722,7 +754,7 @@
       ],
       "popularityScore": 8,
       "rating": 6.9,
-      "qualityRank": 43,
+      "qualityRank": 45,
       "popularityRank": 34,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -738,7 +770,7 @@
       ],
       "popularityScore": 16,
       "rating": 6.9,
-      "qualityRank": 44,
+      "qualityRank": 46,
       "popularityRank": 72,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -754,7 +786,7 @@
       ],
       "popularityScore": 17,
       "rating": 6.9,
-      "qualityRank": 45,
+      "qualityRank": 47,
       "popularityRank": 76,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -770,7 +802,7 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 46,
+      "qualityRank": 48,
       "popularityRank": null,
       "qualityDelta": -2,
       "popularityDelta": null
@@ -786,7 +818,7 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 47,
+      "qualityRank": 49,
       "popularityRank": null,
       "qualityDelta": -2,
       "popularityDelta": null
@@ -802,7 +834,7 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 48,
+      "qualityRank": 50,
       "popularityRank": null,
       "qualityDelta": -2,
       "popularityDelta": null
@@ -819,7 +851,7 @@
       ],
       "popularityScore": 6,
       "rating": 6.8,
-      "qualityRank": 49,
+      "qualityRank": 51,
       "popularityRank": 25,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -835,7 +867,7 @@
       ],
       "popularityScore": 9,
       "rating": 6.8,
-      "qualityRank": 50,
+      "qualityRank": 52,
       "popularityRank": 40,
       "qualityDelta": -2,
       "popularityDelta": 0
@@ -851,26 +883,10 @@
       ],
       "popularityScore": 20,
       "rating": 6.8,
-      "qualityRank": 51,
+      "qualityRank": 53,
       "popularityRank": 86,
       "qualityDelta": -2,
       "popularityDelta": 0
-    },
-    {
-      "id": "38436819",
-      "titleCn": "姐，他真是我姐夫",
-      "titleKr": "제，타전스워제푸",
-      "url": "https://movie.douban.com/subject/38436819/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932723485.jpg",
-      "genres": [
-        "romance"
-      ],
-      "popularityScore": null,
-      "rating": 6.8,
-      "qualityRank": 52,
-      "popularityRank": null,
-      "qualityDelta": -2,
-      "popularityDelta": null
     },
     {
       "id": "36415590",
@@ -883,9 +899,9 @@
       ],
       "popularityScore": 1,
       "rating": 6.8,
-      "qualityRank": 53,
+      "qualityRank": 54,
       "popularityRank": 4,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -899,9 +915,9 @@
       ],
       "popularityScore": 20,
       "rating": 6.8,
-      "qualityRank": 54,
+      "qualityRank": 55,
       "popularityRank": 87,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -915,9 +931,9 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 55,
+      "qualityRank": 56,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -931,9 +947,9 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 56,
+      "qualityRank": 57,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -948,9 +964,9 @@
       ],
       "popularityScore": 3,
       "rating": 6.7,
-      "qualityRank": 57,
+      "qualityRank": 58,
       "popularityRank": 13,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -964,9 +980,9 @@
       ],
       "popularityScore": 14,
       "rating": 6.7,
-      "qualityRank": 58,
+      "qualityRank": 59,
       "popularityRank": 61,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -980,9 +996,9 @@
       ],
       "popularityScore": 20,
       "rating": 6.7,
-      "qualityRank": 59,
+      "qualityRank": 60,
       "popularityRank": 88,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -996,7 +1012,7 @@
       ],
       "popularityScore": 8,
       "rating": 6.7,
-      "qualityRank": 60,
+      "qualityRank": 61,
       "popularityRank": 35,
       "qualityDelta": -1,
       "popularityDelta": 0
@@ -1012,26 +1028,10 @@
       ],
       "popularityScore": 17,
       "rating": 6.7,
-      "qualityRank": 61,
-      "popularityRank": 77,
-      "qualityDelta": -3,
-      "popularityDelta": 0
-    },
-    {
-      "id": "35235320",
-      "titleCn": "两京十五日",
-      "titleKr": "량징스우르",
-      "url": "https://movie.douban.com/subject/35235320/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937593221.jpg",
-      "genres": [
-        "hyundai"
-      ],
-      "popularityScore": 4,
-      "rating": 6.6,
       "qualityRank": 62,
-      "popularityRank": 18,
-      "qualityDelta": -2,
-      "popularityDelta": -1
+      "popularityRank": 77,
+      "qualityDelta": -1,
+      "popularityDelta": 0
     },
     {
       "id": "36660844",
@@ -1047,7 +1047,7 @@
       "rating": 6.6,
       "qualityRank": 63,
       "popularityRank": 26,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1063,8 +1063,8 @@
       "rating": 6.6,
       "qualityRank": 64,
       "popularityRank": 22,
-      "qualityDelta": -2,
-      "popularityDelta": 1
+      "qualityDelta": 0,
+      "popularityDelta": 0
     },
     {
       "id": "35452068",
@@ -1079,7 +1079,23 @@
       "rating": 6.6,
       "qualityRank": 65,
       "popularityRank": 44,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
+      "popularityDelta": 0
+    },
+    {
+      "id": "35235320",
+      "titleCn": "两京十五日",
+      "titleKr": "량징스우르",
+      "url": "https://movie.douban.com/subject/35235320/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937593221.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 4,
+      "rating": 6.5,
+      "qualityRank": 66,
+      "popularityRank": 18,
+      "qualityDelta": -4,
       "popularityDelta": 0
     },
     {
@@ -1093,9 +1109,9 @@
       ],
       "popularityScore": 19,
       "rating": 6.5,
-      "qualityRank": 66,
+      "qualityRank": 67,
       "popularityRank": 83,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1109,9 +1125,9 @@
       ],
       "popularityScore": 11,
       "rating": 6.5,
-      "qualityRank": 67,
+      "qualityRank": 68,
       "popularityRank": 48,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1125,9 +1141,9 @@
       ],
       "popularityScore": null,
       "rating": 6.5,
-      "qualityRank": 68,
+      "qualityRank": 69,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -1142,9 +1158,9 @@
       ],
       "popularityScore": 1,
       "rating": 6.4,
-      "qualityRank": 69,
+      "qualityRank": 70,
       "popularityRank": 5,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1158,9 +1174,9 @@
       ],
       "popularityScore": 3,
       "rating": 6.4,
-      "qualityRank": 70,
+      "qualityRank": 71,
       "popularityRank": 14,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1174,10 +1190,10 @@
       ],
       "popularityScore": 5,
       "rating": 6.3,
-      "qualityRank": 71,
+      "qualityRank": 72,
       "popularityRank": 23,
-      "qualityDelta": -2,
-      "popularityDelta": -5
+      "qualityDelta": -1,
+      "popularityDelta": 0
     },
     {
       "id": "35496641",
@@ -1190,7 +1206,7 @@
       ],
       "popularityScore": 6,
       "rating": 6.3,
-      "qualityRank": 72,
+      "qualityRank": 73,
       "popularityRank": 27,
       "qualityDelta": -1,
       "popularityDelta": 0
@@ -1206,9 +1222,9 @@
       ],
       "popularityScore": 9,
       "rating": 6.3,
-      "qualityRank": 73,
+      "qualityRank": 74,
       "popularityRank": 41,
-      "qualityDelta": -3,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1222,9 +1238,9 @@
       ],
       "popularityScore": 14,
       "rating": 6.2,
-      "qualityRank": 74,
+      "qualityRank": 75,
       "popularityRank": 62,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1238,9 +1254,9 @@
       ],
       "popularityScore": 15,
       "rating": 6.2,
-      "qualityRank": 75,
+      "qualityRank": 76,
       "popularityRank": 67,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1254,9 +1270,9 @@
       ],
       "popularityScore": 14,
       "rating": 5.9,
-      "qualityRank": 76,
+      "qualityRank": 77,
       "popularityRank": 63,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1270,9 +1286,9 @@
       ],
       "popularityScore": 15,
       "rating": 5.9,
-      "qualityRank": 77,
+      "qualityRank": 78,
       "popularityRank": 68,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1286,9 +1302,9 @@
       ],
       "popularityScore": 18,
       "rating": 5.9,
-      "qualityRank": 78,
+      "qualityRank": 79,
       "popularityRank": 80,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1302,9 +1318,9 @@
       ],
       "popularityScore": 18,
       "rating": 5.8,
-      "qualityRank": 79,
+      "qualityRank": 80,
       "popularityRank": 81,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1318,9 +1334,9 @@
       ],
       "popularityScore": 13,
       "rating": 5.4,
-      "qualityRank": 80,
+      "qualityRank": 81,
       "popularityRank": 58,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1334,9 +1350,9 @@
       ],
       "popularityScore": 10,
       "rating": 5.4,
-      "qualityRank": 81,
+      "qualityRank": 82,
       "popularityRank": 45,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1350,9 +1366,9 @@
       ],
       "popularityScore": 11,
       "rating": 5.0,
-      "qualityRank": 82,
+      "qualityRank": 83,
       "popularityRank": 49,
-      "qualityDelta": -2,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -1452,43 +1468,11 @@
       "popularityDelta": 0
     },
     {
-      "id": "38931886",
-      "titleCn": "永恒：辛追的一生",
-      "titleKr": "융헝：신주이더이성",
-      "url": "https://movie.douban.com/subject/38931886/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936604885.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "38924571",
-      "titleCn": "伪装者浓雾之下",
-      "titleKr": "웨이좡저농우즈샤",
-      "url": "https://movie.douban.com/subject/38924571/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936505442.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "39034318",
-      "titleCn": "成化犁庭第二季：汪直扫穴",
-      "titleKr": "청화리팅디얼지：왕즈싸오쉐",
-      "url": "https://movie.douban.com/subject/39034318/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381982.jpg",
+      "id": "39034317",
+      "titleCn": "成化犁庭第一季：初代伐酋",
+      "titleKr": "청화리팅디이지：추다이파추",
+      "url": "https://movie.douban.com/subject/39034317/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1516,22 +1500,6 @@
       "popularityDelta": null
     },
     {
-      "id": "39034317",
-      "titleCn": "成化犁庭第一季：初代伐酋",
-      "titleKr": "청화리팅디이지：추다이파추",
-      "url": "https://movie.douban.com/subject/39034317/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
       "id": "39089666",
       "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
       "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
@@ -1546,22 +1514,6 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
-    },
-    {
-      "id": "38364954",
-      "titleCn": "乘风游",
-      "titleKr": "청펑유",
-      "url": "https://movie.douban.com/subject/38364954/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2930629291.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 7,
-      "rating": null,
-      "popularityRank": 31,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
     },
     {
       "id": "37317465",
@@ -1624,6 +1576,22 @@
       "popularityScore": 12,
       "rating": null,
       "popularityRank": 55,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38364954",
+      "titleCn": "乘风游",
+      "titleKr": "청펑유",
+      "url": "https://movie.douban.com/subject/38364954/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2930629291.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 31,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1693,38 +1661,6 @@
       "popularityDelta": null
     },
     {
-      "id": "39010151",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
-      "url": "https://movie.douban.com/subject/39010151/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 17,
-      "rating": null,
-      "popularityRank": 79,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38574242",
-      "titleCn": "终宋2",
-      "titleKr": "종쏭2",
-      "url": "https://movie.douban.com/subject/38574242/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934457952.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
       "id": "37014529",
       "titleCn": "人间惊鸿客",
       "titleKr": "런젠징홍커",
@@ -1736,6 +1672,38 @@
       "popularityScore": 2,
       "rating": null,
       "popularityRank": 10,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38481804",
+      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
+      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
+      "url": "https://movie.douban.com/subject/38481804/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 46,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "39010151",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
+      "url": "https://movie.douban.com/subject/39010151/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 79,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1773,20 +1741,36 @@
       "popularityDelta": 0
     },
     {
-      "id": "38481804",
-      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
-      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
-      "url": "https://movie.douban.com/subject/38481804/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "id": "38563790",
+      "titleCn": "一剑星河渡",
+      "titleKr": "이젠싱허두",
+      "url": "https://movie.douban.com/subject/38563790/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460793.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 10,
+      "popularityScore": 19,
       "rating": null,
-      "popularityRank": 46,
+      "popularityRank": 85,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
+    },
+    {
+      "id": "38574242",
+      "titleCn": "终宋2",
+      "titleKr": "종쏭2",
+      "url": "https://movie.douban.com/subject/38574242/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934457952.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "39056275",
@@ -1803,22 +1787,6 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
-    },
-    {
-      "id": "38563790",
-      "titleCn": "一剑星河渡",
-      "titleKr": "이젠싱허두",
-      "url": "https://movie.douban.com/subject/38563790/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460793.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 19,
-      "rating": null,
-      "popularityRank": 85,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 5
     },
     {
       "id": "37529635",
@@ -1853,22 +1821,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38383286",
-      "titleCn": "剑归",
-      "titleKr": "젠구이",
-      "url": "https://movie.douban.com/subject/38383286/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2931728011.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 11,
-      "rating": null,
-      "popularityRank": 51,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "38928736",
       "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
       "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
@@ -1897,8 +1849,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "38215992",
@@ -1944,6 +1896,22 @@
       "popularityScore": 9,
       "rating": null,
       "popularityRank": 42,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38383286",
+      "titleCn": "剑归",
+      "titleKr": "젠구이",
+      "url": "https://movie.douban.com/subject/38383286/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2931728011.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 51,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -2026,7 +1994,7 @@
       "popularityRank": 90,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": -5
+      "popularityDelta": 0
     }
   ]
 }
