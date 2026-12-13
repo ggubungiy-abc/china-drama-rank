@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T19:54:46+09:00",
-  "checkedAt": "2026-12-12T19:54:46+09:00",
+  "updatedAt": "2026-12-13T18:00:42+09:00",
+  "checkedAt": "2026-12-13T18:00:42+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -336,8 +336,8 @@
       "rating": 7.5,
       "qualityRank": 19,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": 0,
+      "popularityDelta": null
     },
     {
       "id": "38481525",
@@ -352,7 +352,7 @@
       "rating": 7.5,
       "qualityRank": 20,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -384,7 +384,7 @@
       "rating": 7.5,
       "qualityRank": 22,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -400,7 +400,7 @@
       "rating": 7.5,
       "qualityRank": 23,
       "popularityRank": 56,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -416,7 +416,7 @@
       "rating": 7.4,
       "qualityRank": 24,
       "popularityRank": 57,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -432,7 +432,7 @@
       "rating": 7.4,
       "qualityRank": 25,
       "popularityRank": 52,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -448,8 +448,8 @@
       "rating": 7.4,
       "qualityRank": 26,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": 0,
+      "popularityDelta": null
     },
     {
       "id": "36883114",
@@ -464,7 +464,7 @@
       "rating": 7.3,
       "qualityRank": 27,
       "popularityRank": 33,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -481,7 +481,7 @@
       "rating": 7.3,
       "qualityRank": 28,
       "popularityRank": 43,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -497,7 +497,7 @@
       "rating": 7.3,
       "qualityRank": 29,
       "popularityRank": 29,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -514,7 +514,7 @@
       "rating": 7.3,
       "qualityRank": 30,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -530,7 +530,7 @@
       "rating": 7.3,
       "qualityRank": 31,
       "popularityRank": 21,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -546,7 +546,7 @@
       "rating": 7.3,
       "qualityRank": 32,
       "popularityRank": 17,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -562,7 +562,7 @@
       "rating": 7.3,
       "qualityRank": 33,
       "popularityRank": 53,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -578,7 +578,7 @@
       "rating": 7.3,
       "qualityRank": 34,
       "popularityRank": 71,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -594,7 +594,7 @@
       "rating": 7.2,
       "qualityRank": 35,
       "popularityRank": 66,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -610,7 +610,7 @@
       "rating": 7.2,
       "qualityRank": 36,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -626,7 +626,7 @@
       "rating": 7.2,
       "qualityRank": 37,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -642,7 +642,7 @@
       "rating": 7.1,
       "qualityRank": 38,
       "popularityRank": 47,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -658,7 +658,7 @@
       "rating": 7.1,
       "qualityRank": 39,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -674,7 +674,7 @@
       "rating": 7.1,
       "qualityRank": 40,
       "popularityRank": 30,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -691,7 +691,7 @@
       "rating": 7.0,
       "qualityRank": 41,
       "popularityRank": 3,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -708,7 +708,7 @@
       "rating": 7.0,
       "qualityRank": 42,
       "popularityRank": 9,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -724,7 +724,7 @@
       "rating": 7.0,
       "qualityRank": 43,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -740,7 +740,7 @@
       "rating": 7.0,
       "qualityRank": 44,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -756,7 +756,7 @@
       "rating": 6.9,
       "qualityRank": 45,
       "popularityRank": 34,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -772,7 +772,7 @@
       "rating": 6.9,
       "qualityRank": 46,
       "popularityRank": 72,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -788,7 +788,7 @@
       "rating": 6.9,
       "qualityRank": 47,
       "popularityRank": 76,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -804,7 +804,7 @@
       "rating": 6.9,
       "qualityRank": 48,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -820,7 +820,7 @@
       "rating": 6.9,
       "qualityRank": 49,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -836,7 +836,7 @@
       "rating": 6.9,
       "qualityRank": 50,
       "popularityRank": null,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -853,7 +853,7 @@
       "rating": 6.8,
       "qualityRank": 51,
       "popularityRank": 25,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -869,7 +869,7 @@
       "rating": 6.8,
       "qualityRank": 52,
       "popularityRank": 40,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -885,7 +885,7 @@
       "rating": 6.8,
       "qualityRank": 53,
       "popularityRank": 86,
-      "qualityDelta": -2,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -901,7 +901,7 @@
       "rating": 6.8,
       "qualityRank": 54,
       "popularityRank": 4,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -917,7 +917,7 @@
       "rating": 6.8,
       "qualityRank": 55,
       "popularityRank": 87,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -933,7 +933,7 @@
       "rating": 6.8,
       "qualityRank": 56,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -949,7 +949,7 @@
       "rating": 6.8,
       "qualityRank": 57,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -966,7 +966,7 @@
       "rating": 6.7,
       "qualityRank": 58,
       "popularityRank": 13,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -982,7 +982,7 @@
       "rating": 6.7,
       "qualityRank": 59,
       "popularityRank": 61,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -998,7 +998,7 @@
       "rating": 6.7,
       "qualityRank": 60,
       "popularityRank": 88,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1014,7 +1014,7 @@
       "rating": 6.7,
       "qualityRank": 61,
       "popularityRank": 35,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1030,7 +1030,7 @@
       "rating": 6.7,
       "qualityRank": 62,
       "popularityRank": 77,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1095,7 +1095,7 @@
       "rating": 6.5,
       "qualityRank": 66,
       "popularityRank": 18,
-      "qualityDelta": -4,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1111,7 +1111,7 @@
       "rating": 6.5,
       "qualityRank": 67,
       "popularityRank": 83,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1127,7 +1127,7 @@
       "rating": 6.5,
       "qualityRank": 68,
       "popularityRank": 48,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1143,7 +1143,7 @@
       "rating": 6.5,
       "qualityRank": 69,
       "popularityRank": null,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -1160,7 +1160,7 @@
       "rating": 6.4,
       "qualityRank": 70,
       "popularityRank": 5,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1176,7 +1176,7 @@
       "rating": 6.4,
       "qualityRank": 71,
       "popularityRank": 14,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1192,7 +1192,7 @@
       "rating": 6.3,
       "qualityRank": 72,
       "popularityRank": 23,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1208,7 +1208,7 @@
       "rating": 6.3,
       "qualityRank": 73,
       "popularityRank": 27,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1224,7 +1224,7 @@
       "rating": 6.3,
       "qualityRank": 74,
       "popularityRank": 41,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1240,7 +1240,7 @@
       "rating": 6.2,
       "qualityRank": 75,
       "popularityRank": 62,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1256,7 +1256,7 @@
       "rating": 6.2,
       "qualityRank": 76,
       "popularityRank": 67,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1272,7 +1272,7 @@
       "rating": 5.9,
       "qualityRank": 77,
       "popularityRank": 63,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1288,7 +1288,7 @@
       "rating": 5.9,
       "qualityRank": 78,
       "popularityRank": 68,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1304,7 +1304,7 @@
       "rating": 5.9,
       "qualityRank": 79,
       "popularityRank": 80,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1320,7 +1320,7 @@
       "rating": 5.8,
       "qualityRank": 80,
       "popularityRank": 81,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1336,7 +1336,7 @@
       "rating": 5.4,
       "qualityRank": 81,
       "popularityRank": 58,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1352,7 +1352,7 @@
       "rating": 5.4,
       "qualityRank": 82,
       "popularityRank": 45,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1368,7 +1368,7 @@
       "rating": 5.0,
       "qualityRank": 83,
       "popularityRank": 49,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1436,22 +1436,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "35937225",
-      "titleCn": "九个弹孔",
-      "titleKr": "주거단콩",
-      "url": "https://movie.douban.com/subject/35937225/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "33379740",
       "titleCn": "人民的选择",
       "titleKr": "런민더쉬안쩌",
@@ -1463,6 +1447,22 @@
       "popularityScore": 14,
       "rating": null,
       "popularityRank": 64,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "35937225",
+      "titleCn": "九个弹孔",
+      "titleKr": "주거단콩",
+      "url": "https://movie.douban.com/subject/35937225/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 54,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1516,22 +1516,6 @@
       "popularityDelta": null
     },
     {
-      "id": "37317465",
-      "titleCn": "马背摇篮",
-      "titleKr": "마베이야오란",
-      "url": "https://movie.douban.com/subject/37317465/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928758827.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 11,
-      "rating": null,
-      "popularityRank": 50,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "4922839",
       "titleCn": "刘三姐",
       "titleKr": "류싼제",
@@ -1581,6 +1565,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "25982445",
+      "titleCn": "特别输送",
+      "titleKr": "터볘수쏭",
+      "url": "https://movie.douban.com/subject/25982445/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2199584431.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
       "id": "38364954",
       "titleCn": "乘风游",
       "titleKr": "청펑유",
@@ -1592,6 +1592,22 @@
       "popularityScore": 7,
       "rating": null,
       "popularityRank": 31,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "37317465",
+      "titleCn": "马背摇篮",
+      "titleKr": "마베이야오란",
+      "url": "https://movie.douban.com/subject/37317465/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928758827.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 50,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
