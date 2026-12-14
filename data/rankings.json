@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T18:00:42+09:00",
-  "checkedAt": "2026-12-13T18:00:42+09:00",
+  "updatedAt": "2026-12-14T18:25:17+09:00",
+  "checkedAt": "2026-12-14T18:25:17+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -356,22 +356,6 @@
       "popularityDelta": null
     },
     {
-      "id": "38187549",
-      "titleCn": "冒姓琅琊2",
-      "titleKr": "마오싱랑야2",
-      "url": "https://movie.douban.com/subject/38187549/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930835130.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 9,
-      "rating": 7.5,
-      "qualityRank": 21,
-      "popularityRank": 39,
-      "qualityDelta": 0,
-      "popularityDelta": 0
-    },
-    {
       "id": "38189883",
       "titleCn": "一家三口在同班",
       "titleKr": "이자싼커우짜이통반",
@@ -382,9 +366,9 @@
       ],
       "popularityScore": null,
       "rating": 7.5,
-      "qualityRank": 22,
+      "qualityRank": 21,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": null
     },
     {
@@ -398,9 +382,9 @@
       ],
       "popularityScore": 13,
       "rating": 7.5,
-      "qualityRank": 23,
+      "qualityRank": 22,
       "popularityRank": 56,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -414,9 +398,25 @@
       ],
       "popularityScore": 13,
       "rating": 7.4,
-      "qualityRank": 24,
+      "qualityRank": 23,
       "popularityRank": 57,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38187549",
+      "titleCn": "冒姓琅琊2",
+      "titleKr": "마오싱랑야2",
+      "url": "https://movie.douban.com/subject/38187549/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930835130.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 9,
+      "rating": 7.4,
+      "qualityRank": 24,
+      "popularityRank": 39,
+      "qualityDelta": -3,
       "popularityDelta": 0
     },
     {
@@ -913,12 +913,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 20,
+      "popularityScore": null,
       "rating": 6.8,
       "qualityRank": 55,
-      "popularityRank": 87,
+      "popularityRank": null,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": null
     },
     {
       "id": "38245102",
@@ -997,9 +997,9 @@
       "popularityScore": 20,
       "rating": 6.7,
       "qualityRank": 60,
-      "popularityRank": 88,
+      "popularityRank": 87,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "36449912",
@@ -1026,12 +1026,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 17,
+      "popularityScore": 18,
       "rating": 6.7,
       "qualityRank": 62,
-      "popularityRank": 77,
+      "popularityRank": 80,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -3
     },
     {
       "id": "36660844",
@@ -1300,12 +1300,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 18,
+      "popularityScore": 20,
       "rating": 5.9,
       "qualityRank": 79,
-      "popularityRank": 80,
+      "popularityRank": 88,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -8
     },
     {
       "id": "35633152",
@@ -1468,11 +1468,11 @@
       "popularityDelta": 0
     },
     {
-      "id": "39034317",
-      "titleCn": "成化犁庭第一季：初代伐酋",
-      "titleKr": "청화리팅디이지：추다이파추",
-      "url": "https://movie.douban.com/subject/39034317/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
+      "id": "38555098",
+      "titleCn": "真探·一九四九",
+      "titleKr": "전탄·이주쓰주",
+      "url": "https://movie.douban.com/subject/38555098/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937008152.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1480,15 +1480,15 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     },
     {
-      "id": "39010382",
-      "titleCn": "诗行万里长征路",
-      "titleKr": "스항완리창정루",
-      "url": "https://movie.douban.com/subject/39010382/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937005989.jpg",
+      "id": "39034317",
+      "titleCn": "成化犁庭第一季：初代伐酋",
+      "titleKr": "청화리팅디이지：추다이파추",
+      "url": "https://movie.douban.com/subject/39034317/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1542,10 +1542,10 @@
       ],
       "popularityScore": 17,
       "rating": null,
-      "popularityRank": 78,
+      "popularityRank": 77,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "38481652",
@@ -1577,8 +1577,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "38364954",
@@ -1661,22 +1661,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "39083130",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
-      "url": "https://movie.douban.com/subject/39083130/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
       "id": "37014529",
       "titleCn": "人间惊鸿客",
       "titleKr": "런젠징홍커",
@@ -1691,6 +1675,22 @@
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
+    },
+    {
+      "id": "39083130",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
+      "url": "https://movie.douban.com/subject/39083130/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "38481804",
@@ -1719,26 +1719,10 @@
       ],
       "popularityScore": 17,
       "rating": null,
-      "popularityRank": 79,
+      "popularityRank": 78,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "39106807",
-      "titleCn": "我的师兄叫董天宝",
-      "titleKr": "워더스슝자오동톈바오",
-      "url": "https://movie.douban.com/subject/39106807/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937986321.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": 1
     },
     {
       "id": "37125647",
@@ -1771,6 +1755,22 @@
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
+    },
+    {
+      "id": "39106807",
+      "titleCn": "我的师兄叫董天宝",
+      "titleKr": "워더스슝자오동톈바오",
+      "url": "https://movie.douban.com/subject/39106807/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937986321.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "38574242",
@@ -1821,38 +1821,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38231759",
-      "titleCn": "行道者之墨狂刀",
-      "titleKr": "항다오저즈모쾅다오",
-      "url": "https://movie.douban.com/subject/38231759/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929517723.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 7,
-      "rating": null,
-      "popularityRank": 32,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38928736",
-      "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
-      "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
-      "url": "https://movie.douban.com/subject/38928736/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936545541.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 16,
-      "rating": null,
-      "popularityRank": 74,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "38208933",
       "titleCn": "少年侠客行之风雪长安",
       "titleKr": "사오녠샤커싱즈펑쉐창안",
@@ -1880,6 +1848,22 @@
       "popularityScore": 6,
       "rating": null,
       "popularityRank": 28,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38231759",
+      "titleCn": "行道者之墨狂刀",
+      "titleKr": "항다오저즈모쾅다오",
+      "url": "https://movie.douban.com/subject/38231759/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929517723.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 32,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1981,6 +1965,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38928736",
+      "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
+      "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
+      "url": "https://movie.douban.com/subject/38928736/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936545541.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 16,
+      "rating": null,
+      "popularityRank": 74,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38186886",
       "titleCn": "不死暴君：重掌天下从踏碎龙椅开始",
       "titleKr": "부쓰바오쥔：종장톈샤총타쑤이롱이카이스",
@@ -2011,6 +2011,22 @@
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
+    },
+    {
+      "id": "37463990",
+      "titleCn": "疾风劲草",
+      "titleKr": "지펑징차오",
+      "url": "https://movie.douban.com/subject/37463990/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937884538.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 79,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     }
   ]
 }
