@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T00:19:19+09:00",
-  "checkedAt": "2026-12-16T00:19:19+09:00",
+  "updatedAt": "2026-12-16T18:28:11+09:00",
+  "checkedAt": "2026-12-16T18:28:11+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -108,7 +108,7 @@
       "qualityRank": 5,
       "popularityRank": 16,
       "qualityDelta": 0,
-      "popularityDelta": -5
+      "popularityDelta": 0
     },
     {
       "id": "35295564",
@@ -189,7 +189,7 @@
       "qualityRank": 10,
       "popularityRank": 17,
       "qualityDelta": 0,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "37296949",
@@ -304,7 +304,7 @@
       "qualityRank": 17,
       "popularityRank": 11,
       "qualityDelta": 0,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "36675848",
@@ -468,23 +468,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38242967",
-      "titleCn": "冒姓琅琊3",
-      "titleKr": "마오싱랑야3",
-      "url": "https://movie.douban.com/subject/38242967/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931809667.jpg",
-      "genres": [
-        "yeoksa",
-        "romance"
-      ],
-      "popularityScore": 10,
-      "rating": 7.3,
-      "qualityRank": 28,
-      "popularityRank": 43,
-      "qualityDelta": 0,
-      "popularityDelta": 0
-    },
-    {
       "id": "36514978",
       "titleCn": "成何体统",
       "titleKr": "청허티통",
@@ -495,9 +478,9 @@
       ],
       "popularityScore": 7,
       "rating": 7.3,
-      "qualityRank": 29,
+      "qualityRank": 28,
       "popularityRank": 29,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -512,9 +495,9 @@
       ],
       "popularityScore": null,
       "rating": 7.3,
-      "qualityRank": 30,
+      "qualityRank": 29,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": null
     },
     {
@@ -528,9 +511,9 @@
       ],
       "popularityScore": 5,
       "rating": 7.3,
-      "qualityRank": 31,
+      "qualityRank": 30,
       "popularityRank": 21,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -544,10 +527,10 @@
       ],
       "popularityScore": 4,
       "rating": 7.3,
-      "qualityRank": 32,
+      "qualityRank": 31,
       "popularityRank": 18,
-      "qualityDelta": 0,
-      "popularityDelta": -1
+      "qualityDelta": 1,
+      "popularityDelta": 0
     },
     {
       "id": "37317021",
@@ -560,9 +543,9 @@
       ],
       "popularityScore": 12,
       "rating": 7.3,
-      "qualityRank": 33,
+      "qualityRank": 32,
       "popularityRank": 53,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -574,12 +557,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 16,
+      "popularityScore": 17,
       "rating": 7.3,
-      "qualityRank": 34,
-      "popularityRank": 71,
-      "qualityDelta": 0,
-      "popularityDelta": 0
+      "qualityRank": 33,
+      "popularityRank": 76,
+      "qualityDelta": 1,
+      "popularityDelta": -5
     },
     {
       "id": "36810153",
@@ -592,9 +575,26 @@
       ],
       "popularityScore": 15,
       "rating": 7.2,
-      "qualityRank": 35,
+      "qualityRank": 34,
       "popularityRank": 66,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38242967",
+      "titleCn": "冒姓琅琊3",
+      "titleKr": "마오싱랑야3",
+      "url": "https://movie.douban.com/subject/38242967/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931809667.jpg",
+      "genres": [
+        "yeoksa",
+        "romance"
+      ],
+      "popularityScore": 10,
+      "rating": 7.2,
+      "qualityRank": 35,
+      "popularityRank": 43,
+      "qualityDelta": -7,
       "popularityDelta": 0
     },
     {
@@ -771,9 +771,9 @@
       "popularityScore": 16,
       "rating": 6.9,
       "qualityRank": 46,
-      "popularityRank": 72,
+      "popularityRank": 71,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "37066824",
@@ -787,9 +787,9 @@
       "popularityScore": 17,
       "rating": 6.9,
       "qualityRank": 47,
-      "popularityRank": 76,
+      "popularityRank": 77,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "35897502",
@@ -967,7 +967,7 @@
       "qualityRank": 58,
       "popularityRank": 12,
       "qualityDelta": 0,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "35929169",
@@ -1096,7 +1096,7 @@
       "qualityRank": 66,
       "popularityRank": 13,
       "qualityDelta": 0,
-      "popularityDelta": 5
+      "popularityDelta": 0
     },
     {
       "id": "35861007",
@@ -1448,24 +1448,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
-    },
-    {
-      "id": "33379740",
-      "titleCn": "人民的选择",
-      "titleKr": "런민더쉬안쩌",
-      "url": "https://movie.douban.com/subject/33379740/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928763923.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 14,
-      "rating": null,
-      "popularityRank": 64,
-      "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": null
     },
     {
       "id": "35937225",
@@ -1479,6 +1463,22 @@
       "popularityScore": 12,
       "rating": null,
       "popularityRank": 54,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "33379740",
+      "titleCn": "人民的选择",
+      "titleKr": "런민더쉬안쩌",
+      "url": "https://movie.douban.com/subject/33379740/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928763923.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 64,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1526,10 +1526,10 @@
       ],
       "popularityScore": 16,
       "rating": null,
-      "popularityRank": 73,
+      "popularityRank": 72,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "38555098",
@@ -1548,11 +1548,11 @@
       "popularityDelta": null
     },
     {
-      "id": "39010382",
-      "titleCn": "诗行万里长征路",
-      "titleKr": "스항완리창정루",
-      "url": "https://movie.douban.com/subject/39010382/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937005989.jpg",
+      "id": "39034318",
+      "titleCn": "成化犁庭第二季：汪直扫穴",
+      "titleKr": "청화리팅디얼지：왕즈싸오쉐",
+      "url": "https://movie.douban.com/subject/39034318/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381982.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1564,20 +1564,20 @@
       "popularityDelta": "new"
     },
     {
-      "id": "38393455",
-      "titleCn": "我在大明那些年2：永乐篇上",
-      "titleKr": "워짜이다밍나셰녠2：융러폔상",
-      "url": "https://movie.douban.com/subject/38393455/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930987742.jpg",
+      "id": "39034317",
+      "titleCn": "成化犁庭第一季：初代伐酋",
+      "titleKr": "청화리팅디이지：추다이파추",
+      "url": "https://movie.douban.com/subject/39034317/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 17,
+      "popularityScore": null,
       "rating": null,
-      "popularityRank": 77,
       "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     },
     {
       "id": "37317465",
@@ -1594,6 +1594,22 @@
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
+    },
+    {
+      "id": "38393455",
+      "titleCn": "我在大明那些年2：永乐篇上",
+      "titleKr": "워짜이다밍나셰녠2：융러폔상",
+      "url": "https://movie.douban.com/subject/38393455/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930987742.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 78,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "38481652",
@@ -1677,22 +1693,6 @@
       "popularityDelta": null
     },
     {
-      "id": "38544860",
-      "titleCn": "山竹刀",
-      "titleKr": "산주다오",
-      "url": "https://movie.douban.com/subject/38544860/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935499952.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 5,
-      "rating": null,
-      "popularityRank": 24,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "38481804",
       "titleCn": "谁说没灵根不能修仙的？之无灵证道",
       "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
@@ -1719,23 +1719,23 @@
       ],
       "popularityScore": 17,
       "rating": null,
-      "popularityRank": 78,
+      "popularityRank": 79,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
-      "id": "37125647",
-      "titleCn": "少侠逆袭攻略",
-      "titleKr": "사오샤니시공뤠",
-      "url": "https://movie.douban.com/subject/37125647/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933927992.jpg",
+      "id": "38544860",
+      "titleCn": "山竹刀",
+      "titleKr": "산주다오",
+      "url": "https://movie.douban.com/subject/38544860/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935499952.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 4,
+      "popularityScore": 5,
       "rating": null,
-      "popularityRank": 20,
+      "popularityRank": 24,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1757,6 +1757,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38574242",
+      "titleCn": "终宋2",
+      "titleKr": "종쏭2",
+      "url": "https://movie.douban.com/subject/38574242/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934457952.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
+    },
+    {
       "id": "39106807",
       "titleCn": "我的师兄叫董天宝",
       "titleKr": "워더스슝자오동톈바오",
@@ -1773,20 +1789,20 @@
       "popularityDelta": null
     },
     {
-      "id": "38574242",
-      "titleCn": "终宋2",
-      "titleKr": "종쏭2",
-      "url": "https://movie.douban.com/subject/38574242/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934457952.jpg",
+      "id": "37125647",
+      "titleCn": "少侠逆袭攻略",
+      "titleKr": "사오샤니시공뤠",
+      "url": "https://movie.douban.com/subject/37125647/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933927992.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": null,
+      "popularityScore": 4,
       "rating": null,
+      "popularityRank": 20,
       "qualityRank": null,
-      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": 0
     },
     {
       "id": "39056275",
@@ -1975,10 +1991,10 @@
       ],
       "popularityScore": 16,
       "rating": null,
-      "popularityRank": 74,
+      "popularityRank": 73,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "38186886",
@@ -2021,12 +2037,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 17,
+      "popularityScore": 16,
       "rating": null,
-      "popularityRank": 79,
+      "popularityRank": 74,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 5
     }
   ]
 }
