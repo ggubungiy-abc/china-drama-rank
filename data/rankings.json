@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T10:44:22+09:00",
-  "checkedAt": "2026-12-17T10:44:22+09:00",
+  "updatedAt": "2026-12-18T09:19:17+09:00",
+  "checkedAt": "2026-12-18T09:19:17+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -353,7 +353,7 @@
       "rating": 7.5,
       "qualityRank": 20,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -369,7 +369,7 @@
       "rating": 7.5,
       "qualityRank": 21,
       "popularityRank": 56,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -385,7 +385,7 @@
       "rating": 7.4,
       "qualityRank": 22,
       "popularityRank": 57,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -401,7 +401,7 @@
       "rating": 7.4,
       "qualityRank": 23,
       "popularityRank": 39,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -417,7 +417,7 @@
       "rating": 7.4,
       "qualityRank": 24,
       "popularityRank": 52,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -433,7 +433,7 @@
       "rating": 7.4,
       "qualityRank": 25,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -449,7 +449,7 @@
       "rating": 7.3,
       "qualityRank": 26,
       "popularityRank": 33,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -465,7 +465,7 @@
       "rating": 7.3,
       "qualityRank": 27,
       "popularityRank": 29,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -482,7 +482,7 @@
       "rating": 7.3,
       "qualityRank": 28,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -498,7 +498,7 @@
       "rating": 7.3,
       "qualityRank": 29,
       "popularityRank": 21,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -514,7 +514,7 @@
       "rating": 7.3,
       "qualityRank": 30,
       "popularityRank": 18,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -530,7 +530,7 @@
       "rating": 7.3,
       "qualityRank": 31,
       "popularityRank": 53,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -546,7 +546,7 @@
       "rating": 7.3,
       "qualityRank": 32,
       "popularityRank": 76,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -562,7 +562,7 @@
       "rating": 7.2,
       "qualityRank": 33,
       "popularityRank": 66,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -579,7 +579,7 @@
       "rating": 7.2,
       "qualityRank": 34,
       "popularityRank": 43,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -595,7 +595,7 @@
       "rating": 7.2,
       "qualityRank": 35,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -611,7 +611,7 @@
       "rating": 7.2,
       "qualityRank": 36,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -627,7 +627,7 @@
       "rating": 7.1,
       "qualityRank": 37,
       "popularityRank": 47,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -643,7 +643,7 @@
       "rating": 7.1,
       "qualityRank": 38,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -659,8 +659,8 @@
       "rating": 7.1,
       "qualityRank": 39,
       "popularityRank": 25,
-      "qualityDelta": 1,
-      "popularityDelta": 5
+      "qualityDelta": 0,
+      "popularityDelta": 0
     },
     {
       "id": "36310054",
@@ -676,7 +676,7 @@
       "rating": 7.0,
       "qualityRank": 40,
       "popularityRank": 3,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -693,7 +693,7 @@
       "rating": 7.0,
       "qualityRank": 41,
       "popularityRank": 9,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -709,7 +709,23 @@
       "rating": 7.0,
       "qualityRank": 42,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
+      "popularityDelta": null
+    },
+    {
+      "id": "38461167",
+      "titleCn": "极速营救",
+      "titleKr": "지쑤잉주",
+      "url": "https://movie.douban.com/subject/38461167/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932597604.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": null,
+      "rating": 7.0,
+      "qualityRank": 43,
+      "popularityRank": null,
+      "qualityDelta": 6,
       "popularityDelta": null
     },
     {
@@ -723,9 +739,9 @@
       ],
       "popularityScore": null,
       "rating": 7.0,
-      "qualityRank": 43,
+      "qualityRank": 44,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -739,9 +755,9 @@
       ],
       "popularityScore": 8,
       "rating": 6.9,
-      "qualityRank": 44,
+      "qualityRank": 45,
       "popularityRank": 34,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -755,9 +771,9 @@
       ],
       "popularityScore": 16,
       "rating": 6.9,
-      "qualityRank": 45,
+      "qualityRank": 46,
       "popularityRank": 71,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -771,9 +787,9 @@
       ],
       "popularityScore": 17,
       "rating": 6.9,
-      "qualityRank": 46,
+      "qualityRank": 47,
       "popularityRank": 77,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": 0
     },
     {
@@ -787,9 +803,9 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 47,
+      "qualityRank": 48,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -803,25 +819,9 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 48,
-      "popularityRank": null,
-      "qualityDelta": 1,
-      "popularityDelta": null
-    },
-    {
-      "id": "38461167",
-      "titleCn": "极速营救",
-      "titleKr": "지쑤잉주",
-      "url": "https://movie.douban.com/subject/38461167/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932597604.jpg",
-      "genres": [
-        "suspense"
-      ],
-      "popularityScore": null,
-      "rating": 6.9,
       "qualityRank": 49,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -838,8 +838,8 @@
       "rating": 6.8,
       "qualityRank": 50,
       "popularityRank": 26,
-      "qualityDelta": 1,
-      "popularityDelta": -1
+      "qualityDelta": 0,
+      "popularityDelta": 0
     },
     {
       "id": "36618951",
@@ -854,7 +854,7 @@
       "rating": 6.8,
       "qualityRank": 51,
       "popularityRank": 40,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -870,7 +870,7 @@
       "rating": 6.8,
       "qualityRank": 52,
       "popularityRank": 86,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -886,7 +886,7 @@
       "rating": 6.8,
       "qualityRank": 53,
       "popularityRank": 4,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -902,7 +902,7 @@
       "rating": 6.8,
       "qualityRank": 54,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -918,7 +918,7 @@
       "rating": 6.8,
       "qualityRank": 55,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -934,7 +934,7 @@
       "rating": 6.8,
       "qualityRank": 56,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -951,7 +951,7 @@
       "rating": 6.7,
       "qualityRank": 57,
       "popularityRank": 12,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -967,7 +967,7 @@
       "rating": 6.7,
       "qualityRank": 58,
       "popularityRank": 61,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -983,7 +983,7 @@
       "rating": 6.7,
       "qualityRank": 59,
       "popularityRank": 87,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -999,7 +999,7 @@
       "rating": 6.7,
       "qualityRank": 60,
       "popularityRank": 35,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1015,7 +1015,7 @@
       "rating": 6.7,
       "qualityRank": 61,
       "popularityRank": 80,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1032,8 +1032,8 @@
       "rating": 6.6,
       "qualityRank": 62,
       "popularityRank": 27,
-      "qualityDelta": 1,
-      "popularityDelta": -1
+      "qualityDelta": 0,
+      "popularityDelta": 0
     },
     {
       "id": "36782155",
@@ -1048,7 +1048,7 @@
       "rating": 6.6,
       "qualityRank": 63,
       "popularityRank": 22,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1064,7 +1064,7 @@
       "rating": 6.6,
       "qualityRank": 64,
       "popularityRank": 44,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1080,7 +1080,7 @@
       "rating": 6.5,
       "qualityRank": 65,
       "popularityRank": 13,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1096,7 +1096,7 @@
       "rating": 6.5,
       "qualityRank": 66,
       "popularityRank": 83,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1112,7 +1112,7 @@
       "rating": 6.5,
       "qualityRank": 67,
       "popularityRank": 48,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1128,7 +1128,7 @@
       "rating": 6.5,
       "qualityRank": 68,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -1145,7 +1145,7 @@
       "rating": 6.4,
       "qualityRank": 69,
       "popularityRank": 5,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1161,7 +1161,7 @@
       "rating": 6.4,
       "qualityRank": 70,
       "popularityRank": 14,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1177,7 +1177,7 @@
       "rating": 6.3,
       "qualityRank": 71,
       "popularityRank": 23,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1193,8 +1193,8 @@
       "rating": 6.3,
       "qualityRank": 72,
       "popularityRank": 30,
-      "qualityDelta": 1,
-      "popularityDelta": -3
+      "qualityDelta": 0,
+      "popularityDelta": 0
     },
     {
       "id": "37109676",
@@ -1209,7 +1209,7 @@
       "rating": 6.3,
       "qualityRank": 73,
       "popularityRank": 41,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1221,12 +1221,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 14,
+      "popularityScore": 15,
       "rating": 6.2,
       "qualityRank": 74,
-      "popularityRank": 62,
-      "qualityDelta": 1,
-      "popularityDelta": 0
+      "popularityRank": 67,
+      "qualityDelta": 0,
+      "popularityDelta": -5
     },
     {
       "id": "37307385",
@@ -1237,12 +1237,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 15,
+      "popularityScore": 16,
       "rating": 6.2,
       "qualityRank": 75,
-      "popularityRank": 67,
-      "qualityDelta": 1,
-      "popularityDelta": 0
+      "popularityRank": 72,
+      "qualityDelta": 0,
+      "popularityDelta": -5
     },
     {
       "id": "37112008",
@@ -1256,9 +1256,9 @@
       "popularityScore": 14,
       "rating": 5.9,
       "qualityRank": 76,
-      "popularityRank": 63,
-      "qualityDelta": 1,
-      "popularityDelta": 0
+      "popularityRank": 62,
+      "qualityDelta": 0,
+      "popularityDelta": 1
     },
     {
       "id": "36889962",
@@ -1273,7 +1273,7 @@
       "rating": 5.9,
       "qualityRank": 77,
       "popularityRank": 68,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1289,7 +1289,7 @@
       "rating": 5.9,
       "qualityRank": 78,
       "popularityRank": 88,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1305,7 +1305,7 @@
       "rating": 5.8,
       "qualityRank": 79,
       "popularityRank": 81,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1321,7 +1321,7 @@
       "rating": 5.4,
       "qualityRank": 80,
       "popularityRank": 58,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1337,7 +1337,7 @@
       "rating": 5.4,
       "qualityRank": 81,
       "popularityRank": 45,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1353,7 +1353,7 @@
       "rating": 5.0,
       "qualityRank": 82,
       "popularityRank": 49,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1437,22 +1437,6 @@
       "popularityDelta": null
     },
     {
-      "id": "38364954",
-      "titleCn": "乘风游",
-      "titleKr": "청펑유",
-      "url": "https://movie.douban.com/subject/38364954/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2930629291.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 7,
-      "rating": null,
-      "popularityRank": 31,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "35937225",
       "titleCn": "九个弹孔",
       "titleKr": "주거단콩",
@@ -1469,6 +1453,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38364954",
+      "titleCn": "乘风游",
+      "titleKr": "청펑유",
+      "url": "https://movie.douban.com/subject/38364954/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2930629291.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 31,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "33379740",
       "titleCn": "人民的选择",
       "titleKr": "런민더쉬안쩌",
@@ -1479,26 +1479,10 @@
       ],
       "popularityScore": 14,
       "rating": null,
-      "popularityRank": 64,
+      "popularityRank": 63,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "39089666",
-      "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
-      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
-      "url": "https://movie.douban.com/subject/39089666/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": 1
     },
     {
       "id": "38555098",
@@ -1549,11 +1533,11 @@
       "popularityDelta": null
     },
     {
-      "id": "39010382",
-      "titleCn": "诗行万里长征路",
-      "titleKr": "스항완리창정루",
-      "url": "https://movie.douban.com/subject/39010382/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937005989.jpg",
+      "id": "39089666",
+      "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
+      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
+      "url": "https://movie.douban.com/subject/39089666/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1561,8 +1545,24 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
+    },
+    {
+      "id": "4922839",
+      "titleCn": "刘三姐",
+      "titleKr": "류싼제",
+      "url": "https://movie.douban.com/subject/4922839/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 16,
+      "rating": null,
+      "popularityRank": 73,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "37317465",
@@ -1576,22 +1576,6 @@
       "popularityScore": 11,
       "rating": null,
       "popularityRank": 50,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "4922839",
-      "titleCn": "刘三姐",
-      "titleKr": "류싼제",
-      "url": "https://movie.douban.com/subject/4922839/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 16,
-      "rating": null,
-      "popularityRank": 72,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1710,33 +1694,33 @@
       "popularityDelta": null
     },
     {
-      "id": "37125647",
-      "titleCn": "少侠逆袭攻略",
-      "titleKr": "사오샤니시공뤠",
-      "url": "https://movie.douban.com/subject/37125647/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933927992.jpg",
+      "id": "38215992",
+      "titleCn": "少年歌行之天下无双",
+      "titleKr": "사오녠거싱즈톈샤우솽",
+      "url": "https://movie.douban.com/subject/38215992/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929240640.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 4,
+      "popularityScore": 6,
       "rating": null,
-      "popularityRank": 20,
+      "popularityRank": 28,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
     },
     {
-      "id": "38544860",
-      "titleCn": "山竹刀",
-      "titleKr": "산주다오",
-      "url": "https://movie.douban.com/subject/38544860/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935499952.jpg",
+      "id": "38231759",
+      "titleCn": "行道者之墨狂刀",
+      "titleKr": "항다오저즈모쾅다오",
+      "url": "https://movie.douban.com/subject/38231759/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929517723.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 5,
+      "popularityScore": 7,
       "rating": null,
-      "popularityRank": 24,
+      "popularityRank": 32,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1806,49 +1790,33 @@
       "popularityDelta": null
     },
     {
-      "id": "39106807",
-      "titleCn": "我的师兄叫董天宝",
-      "titleKr": "워더스슝자오동톈바오",
-      "url": "https://movie.douban.com/subject/39106807/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937986321.jpg",
+      "id": "37125647",
+      "titleCn": "少侠逆袭攻略",
+      "titleKr": "사오샤니시공뤠",
+      "url": "https://movie.douban.com/subject/37125647/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933927992.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": null,
+      "popularityScore": 4,
       "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "38215992",
-      "titleCn": "少年歌行之天下无双",
-      "titleKr": "사오녠거싱즈톈샤우솽",
-      "url": "https://movie.douban.com/subject/38215992/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929240640.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 6,
-      "rating": null,
-      "popularityRank": 28,
+      "popularityRank": 20,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
     },
     {
-      "id": "38231759",
-      "titleCn": "行道者之墨狂刀",
-      "titleKr": "항다오저즈모쾅다오",
-      "url": "https://movie.douban.com/subject/38231759/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929517723.jpg",
+      "id": "38544860",
+      "titleCn": "山竹刀",
+      "titleKr": "산주다오",
+      "url": "https://movie.douban.com/subject/38544860/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935499952.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 7,
+      "popularityScore": 5,
       "rating": null,
-      "popularityRank": 32,
+      "popularityRank": 24,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1960,10 +1928,10 @@
       ],
       "popularityScore": 14,
       "rating": null,
-      "popularityRank": 65,
+      "popularityRank": 64,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "38384949",
@@ -1992,10 +1960,10 @@
       ],
       "popularityScore": 16,
       "rating": null,
-      "popularityRank": 73,
+      "popularityRank": 74,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "38186886",
@@ -2038,12 +2006,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 16,
+      "popularityScore": 14,
       "rating": null,
-      "popularityRank": 74,
+      "popularityRank": 65,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 9
     }
   ]
 }
