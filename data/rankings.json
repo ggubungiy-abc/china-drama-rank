@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T09:10:57+09:00",
-  "checkedAt": "2026-12-19T09:10:57+09:00",
+  "updatedAt": "2026-12-20T08:47:01+09:00",
+  "checkedAt": "2026-12-20T08:47:01+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -365,12 +365,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 13,
+      "popularityScore": 14,
       "rating": 7.5,
       "qualityRank": 21,
-      "popularityRank": 56,
+      "popularityRank": 61,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -5
     },
     {
       "id": "37042229",
@@ -384,9 +384,9 @@
       "popularityScore": 13,
       "rating": 7.4,
       "qualityRank": 22,
-      "popularityRank": 57,
+      "popularityRank": 56,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": 1
     },
     {
       "id": "38187549",
@@ -966,9 +966,9 @@
       "popularityScore": 14,
       "rating": 6.7,
       "qualityRank": 58,
-      "popularityRank": 61,
+      "popularityRank": 62,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -1
     },
     {
       "id": "35465012",
@@ -1076,12 +1076,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 14,
+      "popularityScore": 13,
       "rating": 6.6,
       "qualityRank": 65,
-      "popularityRank": 62,
-      "qualityDelta": null,
-      "popularityDelta": 3
+      "popularityRank": 57,
+      "qualityDelta": 0,
+      "popularityDelta": 5
     },
     {
       "id": "35235320",
@@ -1096,7 +1096,7 @@
       "rating": 6.5,
       "qualityRank": 66,
       "popularityRank": 13,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1112,7 +1112,7 @@
       "rating": 6.5,
       "qualityRank": 67,
       "popularityRank": 83,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1128,7 +1128,7 @@
       "rating": 6.5,
       "qualityRank": 68,
       "popularityRank": 48,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1258,7 +1258,7 @@
       "qualityRank": 76,
       "popularityRank": 63,
       "qualityDelta": 0,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "36889962",
@@ -1389,17 +1389,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "35633857",
-      "titleCn": "江海潮生",
-      "titleKr": "장하이차오성",
-      "url": "https://movie.douban.com/subject/35633857/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934239953.jpg",
+      "id": "38192991",
+      "titleCn": "征途",
+      "titleKr": "정투",
+      "url": "https://movie.douban.com/subject/38192991/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 8,
+      "popularityScore": 13,
       "rating": null,
-      "popularityRank": 36,
+      "popularityRank": 59,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1421,17 +1421,17 @@
       "popularityDelta": null
     },
     {
-      "id": "38192991",
-      "titleCn": "征途",
-      "titleKr": "정투",
-      "url": "https://movie.douban.com/subject/38192991/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
+      "id": "35633857",
+      "titleCn": "江海潮生",
+      "titleKr": "장하이차오성",
+      "url": "https://movie.douban.com/subject/35633857/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934239953.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 13,
+      "popularityScore": 8,
       "rating": null,
-      "popularityRank": 59,
+      "popularityRank": 36,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1482,7 +1482,7 @@
       "popularityRank": 64,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "39089666",
@@ -1490,22 +1490,6 @@
       "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
       "url": "https://movie.douban.com/subject/39089666/",
       "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
-      "id": "38555098",
-      "titleCn": "真探·一九四九",
-      "titleKr": "전탄·이주쓰주",
-      "url": "https://movie.douban.com/subject/38555098/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937008152.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1565,6 +1549,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38446752",
+      "titleCn": "再造宋骨",
+      "titleKr": "짜이짜오쏭구",
+      "url": "https://movie.douban.com/subject/38446752/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 84,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "37317465",
       "titleCn": "马背摇篮",
       "titleKr": "마베이야오란",
@@ -1614,33 +1614,33 @@
       "popularityDelta": 0
     },
     {
-      "id": "38446752",
-      "titleCn": "再造宋骨",
-      "titleKr": "짜이짜오쏭구",
-      "url": "https://movie.douban.com/subject/38446752/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 19,
-      "rating": null,
-      "popularityRank": 84,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38190902",
-      "titleCn": "武则天传奇",
-      "titleKr": "우쩌톈촨치",
-      "url": "https://movie.douban.com/subject/38190902/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932387615.jpg",
+      "id": "37195444",
+      "titleCn": "染指流年",
+      "titleKr": "란즈류녠",
+      "url": "https://movie.douban.com/subject/37195444/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
       "genres": [
         "yeoksa"
       ],
       "popularityScore": 20,
       "rating": null,
       "popularityRank": 89,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38574242",
+      "titleCn": "终宋2",
+      "titleKr": "종쏭2",
+      "url": "https://movie.douban.com/subject/38574242/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934457952.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 85,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1676,22 +1676,6 @@
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
-    },
-    {
-      "id": "38574242",
-      "titleCn": "终宋2",
-      "titleKr": "종쏭2",
-      "url": "https://movie.douban.com/subject/38574242/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934457952.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 19,
-      "rating": null,
-      "popularityRank": 85,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
     },
     {
       "id": "38215992",
@@ -1739,7 +1723,23 @@
       "popularityRank": 90,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": -5
+      "popularityDelta": 0
+    },
+    {
+      "id": "38619176",
+      "titleCn": "十方武圣",
+      "titleKr": "스팡우성",
+      "url": "https://movie.douban.com/subject/38619176/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935266618.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "38544860",
@@ -1804,22 +1804,6 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
-    },
-    {
-      "id": "38619176",
-      "titleCn": "十方武圣",
-      "titleKr": "스팡우성",
-      "url": "https://movie.douban.com/subject/38619176/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935266618.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
     },
     {
       "id": "38208933",
@@ -1931,7 +1915,7 @@
       "popularityRank": 65,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "38384949",
