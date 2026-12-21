@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T08:47:01+09:00",
-  "checkedAt": "2026-12-20T08:47:01+09:00",
+  "updatedAt": "2026-12-21T09:16:59+09:00",
+  "checkedAt": "2026-12-21T09:16:59+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -370,7 +370,7 @@
       "qualityRank": 21,
       "popularityRank": 61,
       "qualityDelta": 0,
-      "popularityDelta": -5
+      "popularityDelta": 0
     },
     {
       "id": "37042229",
@@ -386,7 +386,7 @@
       "qualityRank": 22,
       "popularityRank": 56,
       "qualityDelta": 0,
-      "popularityDelta": 1
+      "popularityDelta": 0
     },
     {
       "id": "38187549",
@@ -968,7 +968,7 @@
       "qualityRank": 58,
       "popularityRank": 62,
       "qualityDelta": 0,
-      "popularityDelta": -1
+      "popularityDelta": 0
     },
     {
       "id": "35465012",
@@ -1081,7 +1081,7 @@
       "qualityRank": 65,
       "popularityRank": 57,
       "qualityDelta": 0,
-      "popularityDelta": 5
+      "popularityDelta": 0
     },
     {
       "id": "35235320",
@@ -1397,12 +1397,12 @@
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 13,
+      "popularityScore": 12,
       "rating": null,
-      "popularityRank": 59,
+      "popularityRank": 54,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": 5
     },
     {
       "id": "38205019",
@@ -1437,6 +1437,38 @@
       "popularityDelta": 0
     },
     {
+      "id": "39089666",
+      "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
+      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
+      "url": "https://movie.douban.com/subject/39089666/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
+    },
+    {
+      "id": "39090548",
+      "titleCn": "大唐憨婿之我姐姐是太子妃 第七季",
+      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디치지",
+      "url": "https://movie.douban.com/subject/39090548/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938429398.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
       "id": "38364954",
       "titleCn": "乘风游",
       "titleKr": "청펑유",
@@ -1448,22 +1480,6 @@
       "popularityScore": 7,
       "rating": null,
       "popularityRank": 31,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "35937225",
-      "titleCn": "九个弹孔",
-      "titleKr": "주거단콩",
-      "url": "https://movie.douban.com/subject/35937225/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1485,20 +1501,36 @@
       "popularityDelta": 0
     },
     {
-      "id": "39089666",
-      "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
-      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
-      "url": "https://movie.douban.com/subject/39089666/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
+      "id": "35937225",
+      "titleCn": "九个弹孔",
+      "titleKr": "주거단콩",
+      "url": "https://movie.douban.com/subject/35937225/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": null,
+      "popularityScore": 13,
       "rating": null,
+      "popularityRank": 59,
       "qualityRank": null,
-      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": -5
+    },
+    {
+      "id": "4922839",
+      "titleCn": "刘三姐",
+      "titleKr": "류싼제",
+      "url": "https://movie.douban.com/subject/4922839/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 16,
+      "rating": null,
+      "popularityRank": 73,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39034318",
@@ -1531,38 +1563,6 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
-    },
-    {
-      "id": "4922839",
-      "titleCn": "刘三姐",
-      "titleKr": "류싼제",
-      "url": "https://movie.douban.com/subject/4922839/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 16,
-      "rating": null,
-      "popularityRank": 73,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38446752",
-      "titleCn": "再造宋骨",
-      "titleKr": "짜이짜오쏭구",
-      "url": "https://movie.douban.com/subject/38446752/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 19,
-      "rating": null,
-      "popularityRank": 84,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
     },
     {
       "id": "37317465",
@@ -1614,6 +1614,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38446752",
+      "titleCn": "再造宋骨",
+      "titleKr": "짜이짜오쏭구",
+      "url": "https://movie.douban.com/subject/38446752/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 84,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "37195444",
       "titleCn": "染指流年",
       "titleKr": "란즈류녠",
@@ -1626,8 +1642,8 @@
       "rating": null,
       "popularityRank": 89,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38574242",
@@ -1710,6 +1726,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38383286",
+      "titleCn": "剑归",
+      "titleKr": "젠구이",
+      "url": "https://movie.douban.com/subject/38383286/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2931728011.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 51,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38563790",
       "titleCn": "一剑星河渡",
       "titleKr": "이젠싱허두",
@@ -1742,6 +1774,22 @@
       "popularityDelta": null
     },
     {
+      "id": "37125647",
+      "titleCn": "少侠逆袭攻略",
+      "titleKr": "사오샤니시공뤠",
+      "url": "https://movie.douban.com/subject/37125647/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933927992.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 4,
+      "rating": null,
+      "popularityRank": 20,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38544860",
       "titleCn": "山竹刀",
       "titleKr": "산주다오",
@@ -1758,17 +1806,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "38383286",
-      "titleCn": "剑归",
-      "titleKr": "젠구이",
-      "url": "https://movie.douban.com/subject/38383286/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2931728011.jpg",
+      "id": "38928736",
+      "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
+      "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
+      "url": "https://movie.douban.com/subject/38928736/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936545541.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 11,
+      "popularityScore": 16,
       "rating": null,
-      "popularityRank": 51,
+      "popularityRank": 74,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1806,22 +1854,6 @@
       "popularityDelta": null
     },
     {
-      "id": "38208933",
-      "titleCn": "少年侠客行之风雪长安",
-      "titleKr": "사오녠샤커싱즈펑쉐창안",
-      "url": "https://movie.douban.com/subject/38208933/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934722454.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": null,
-      "rating": null,
-      "qualityRank": null,
-      "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
-    },
-    {
       "id": "37529635",
       "titleCn": "仙剑三·生情",
       "titleKr": "셴젠싼·성칭",
@@ -1833,22 +1865,6 @@
       "popularityScore": 3,
       "rating": null,
       "popularityRank": 15,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "37125647",
-      "titleCn": "少侠逆袭攻略",
-      "titleKr": "사오샤니시공뤠",
-      "url": "https://movie.douban.com/subject/37125647/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933927992.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 4,
-      "rating": null,
-      "popularityRank": 20,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1929,22 +1945,6 @@
       "popularityScore": 15,
       "rating": null,
       "popularityRank": 70,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38928736",
-      "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
-      "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
-      "url": "https://movie.douban.com/subject/38928736/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936545541.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 16,
-      "rating": null,
-      "popularityRank": 74,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
