@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T09:16:59+09:00",
-  "checkedAt": "2026-12-21T09:16:59+09:00",
+  "updatedAt": "2026-12-22T11:35:54+09:00",
+  "checkedAt": "2026-12-22T11:35:54+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -713,22 +713,6 @@
       "popularityDelta": null
     },
     {
-      "id": "38461167",
-      "titleCn": "极速营救",
-      "titleKr": "지쑤잉주",
-      "url": "https://movie.douban.com/subject/38461167/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932597604.jpg",
-      "genres": [
-        "suspense"
-      ],
-      "popularityScore": null,
-      "rating": 7.0,
-      "qualityRank": 43,
-      "popularityRank": null,
-      "qualityDelta": 0,
-      "popularityDelta": null
-    },
-    {
       "id": "38394609",
       "titleCn": "风水天师",
       "titleKr": "펑수이톈스",
@@ -739,9 +723,9 @@
       ],
       "popularityScore": null,
       "rating": 7.0,
-      "qualityRank": 44,
+      "qualityRank": 43,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": null
     },
     {
@@ -755,9 +739,9 @@
       ],
       "popularityScore": 8,
       "rating": 6.9,
-      "qualityRank": 45,
+      "qualityRank": 44,
       "popularityRank": 34,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -771,9 +755,9 @@
       ],
       "popularityScore": 16,
       "rating": 6.9,
-      "qualityRank": 46,
+      "qualityRank": 45,
       "popularityRank": 71,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -787,9 +771,9 @@
       ],
       "popularityScore": 17,
       "rating": 6.9,
-      "qualityRank": 47,
+      "qualityRank": 46,
       "popularityRank": 77,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
     },
     {
@@ -803,9 +787,9 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
-      "qualityRank": 48,
+      "qualityRank": 47,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": null
     },
     {
@@ -819,9 +803,25 @@
       ],
       "popularityScore": null,
       "rating": 6.9,
+      "qualityRank": 48,
+      "popularityRank": null,
+      "qualityDelta": 1,
+      "popularityDelta": null
+    },
+    {
+      "id": "38461167",
+      "titleCn": "极速营救",
+      "titleKr": "지쑤잉주",
+      "url": "https://movie.douban.com/subject/38461167/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932597604.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": null,
+      "rating": 6.9,
       "qualityRank": 49,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -6,
       "popularityDelta": null
     },
     {
@@ -874,22 +874,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "36415590",
-      "titleCn": "唐宫奇案之青雾风鸣",
-      "titleKr": "탕공치안즈칭우펑밍",
-      "url": "https://movie.douban.com/subject/36415590/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929534370.jpg",
-      "genres": [
-        "suspense"
-      ],
-      "popularityScore": 1,
-      "rating": 6.8,
-      "qualityRank": 53,
-      "popularityRank": 4,
-      "qualityDelta": 0,
-      "popularityDelta": 0
-    },
-    {
       "id": "38194327",
       "titleCn": "凛冬下的罪恶",
       "titleKr": "린동샤더쭈이어",
@@ -900,10 +884,26 @@
       ],
       "popularityScore": null,
       "rating": 6.8,
-      "qualityRank": 54,
+      "qualityRank": 53,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": null
+    },
+    {
+      "id": "36415590",
+      "titleCn": "唐宫奇案之青雾风鸣",
+      "titleKr": "탕공치안즈칭우펑밍",
+      "url": "https://movie.douban.com/subject/36415590/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929534370.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 1,
+      "rating": 6.8,
+      "qualityRank": 54,
+      "popularityRank": 4,
+      "qualityDelta": -1,
+      "popularityDelta": 0
     },
     {
       "id": "38245102",
@@ -1389,22 +1389,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38192991",
-      "titleCn": "征途",
-      "titleKr": "정투",
-      "url": "https://movie.douban.com/subject/38192991/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 5
-    },
-    {
       "id": "38205019",
       "titleCn": "风景这边独好",
       "titleKr": "펑징저볜두하오",
@@ -1419,6 +1403,22 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
+    },
+    {
+      "id": "38192991",
+      "titleCn": "征途",
+      "titleKr": "정투",
+      "url": "https://movie.douban.com/subject/38192991/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 54,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35633857",
@@ -1465,8 +1465,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "38364954",
@@ -1514,7 +1514,7 @@
       "popularityRank": 59,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": -5
+      "popularityDelta": 0
     },
     {
       "id": "4922839",
@@ -1678,22 +1678,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38481804",
-      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
-      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
-      "url": "https://movie.douban.com/subject/38481804/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 10,
-      "rating": null,
-      "popularityRank": 46,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "38215992",
       "titleCn": "少年歌行之天下无双",
       "titleKr": "사오녠거싱즈톈샤우솽",
@@ -1726,6 +1710,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "38481804",
+      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
+      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
+      "url": "https://movie.douban.com/subject/38481804/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 46,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38383286",
       "titleCn": "剑归",
       "titleKr": "젠구이",
@@ -1742,17 +1742,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "38563790",
-      "titleCn": "一剑星河渡",
-      "titleKr": "이젠싱허두",
-      "url": "https://movie.douban.com/subject/38563790/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460793.jpg",
+      "id": "39010151",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
+      "url": "https://movie.douban.com/subject/39010151/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 20,
+      "popularityScore": 17,
       "rating": null,
-      "popularityRank": 90,
+      "popularityRank": 79,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1790,17 +1790,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "38544860",
-      "titleCn": "山竹刀",
-      "titleKr": "산주다오",
-      "url": "https://movie.douban.com/subject/38544860/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935499952.jpg",
+      "id": "38384949",
+      "titleCn": "通天偷听我心声，洪荒全乱了",
+      "titleKr": "통톈터우팅워신성，홍황취안롼러",
+      "url": "https://movie.douban.com/subject/38384949/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930815272.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 5,
+      "popularityScore": 15,
       "rating": null,
-      "popularityRank": 24,
+      "popularityRank": 70,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1822,20 +1822,36 @@
       "popularityDelta": 0
     },
     {
-      "id": "39010151",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
-      "url": "https://movie.douban.com/subject/39010151/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
+      "id": "38563790",
+      "titleCn": "一剑星河渡",
+      "titleKr": "이젠싱허두",
+      "url": "https://movie.douban.com/subject/38563790/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937460793.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 17,
+      "popularityScore": 20,
       "rating": null,
-      "popularityRank": 79,
+      "popularityRank": 90,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
+    },
+    {
+      "id": "39083130",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
+      "url": "https://movie.douban.com/subject/39083130/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     },
     {
       "id": "39056275",
@@ -1865,6 +1881,22 @@
       "popularityScore": 3,
       "rating": null,
       "popularityRank": 15,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38544860",
+      "titleCn": "山竹刀",
+      "titleKr": "산주다오",
+      "url": "https://movie.douban.com/subject/38544860/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935499952.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 5,
+      "rating": null,
+      "popularityRank": 24,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1929,22 +1961,6 @@
       "popularityScore": 14,
       "rating": null,
       "popularityRank": 65,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38384949",
-      "titleCn": "通天偷听我心声，洪荒全乱了",
-      "titleKr": "통톈터우팅워신성，홍황취안롼러",
-      "url": "https://movie.douban.com/subject/38384949/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930815272.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 15,
-      "rating": null,
-      "popularityRank": 70,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
