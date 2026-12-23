@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T11:35:54+09:00",
-  "checkedAt": "2026-12-22T11:35:54+09:00",
+  "updatedAt": "2026-12-23T10:08:41+09:00",
+  "checkedAt": "2026-12-23T10:08:41+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -725,7 +725,7 @@
       "rating": 7.0,
       "qualityRank": 43,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -741,7 +741,7 @@
       "rating": 6.9,
       "qualityRank": 44,
       "popularityRank": 34,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -757,7 +757,7 @@
       "rating": 6.9,
       "qualityRank": 45,
       "popularityRank": 71,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -773,7 +773,7 @@
       "rating": 6.9,
       "qualityRank": 46,
       "popularityRank": 77,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -789,7 +789,7 @@
       "rating": 6.9,
       "qualityRank": 47,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -805,7 +805,7 @@
       "rating": 6.9,
       "qualityRank": 48,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -821,7 +821,7 @@
       "rating": 6.9,
       "qualityRank": 49,
       "popularityRank": null,
-      "qualityDelta": -6,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -886,7 +886,7 @@
       "rating": 6.8,
       "qualityRank": 53,
       "popularityRank": null,
-      "qualityDelta": 1,
+      "qualityDelta": 0,
       "popularityDelta": null
     },
     {
@@ -902,7 +902,7 @@
       "rating": 6.8,
       "qualityRank": 54,
       "popularityRank": 4,
-      "qualityDelta": -1,
+      "qualityDelta": 0,
       "popularityDelta": 0
     },
     {
@@ -1405,22 +1405,6 @@
       "popularityDelta": null
     },
     {
-      "id": "38192991",
-      "titleCn": "征途",
-      "titleKr": "정투",
-      "url": "https://movie.douban.com/subject/38192991/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "35633857",
       "titleCn": "江海潮生",
       "titleKr": "장하이차오성",
@@ -1437,11 +1421,27 @@
       "popularityDelta": 0
     },
     {
-      "id": "39089666",
-      "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
-      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
-      "url": "https://movie.douban.com/subject/39089666/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
+      "id": "38192991",
+      "titleCn": "征途",
+      "titleKr": "정투",
+      "url": "https://movie.douban.com/subject/38192991/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 54,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "39090548",
+      "titleCn": "大唐憨婿之我姐姐是太子妃 第七季",
+      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디치지",
+      "url": "https://movie.douban.com/subject/39090548/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938429398.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1453,11 +1453,11 @@
       "popularityDelta": null
     },
     {
-      "id": "39090548",
-      "titleCn": "大唐憨婿之我姐姐是太子妃 第七季",
-      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디치지",
-      "url": "https://movie.douban.com/subject/39090548/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938429398.jpg",
+      "id": "39089666",
+      "titleCn": "大唐憨婿之我姐姐是太子妃 第六季",
+      "titleKr": "다탕한쉬즈워제제스타이쯔페이 디류지",
+      "url": "https://movie.douban.com/subject/39089666/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937927921.jpg",
       "genres": [
         "yeoksa"
       ],
@@ -1485,17 +1485,17 @@
       "popularityDelta": 0
     },
     {
-      "id": "33379740",
-      "titleCn": "人民的选择",
-      "titleKr": "런민더쉬안쩌",
-      "url": "https://movie.douban.com/subject/33379740/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928763923.jpg",
+      "id": "4922839",
+      "titleCn": "刘三姐",
+      "titleKr": "류싼제",
+      "url": "https://movie.douban.com/subject/4922839/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 14,
+      "popularityScore": 16,
       "rating": null,
-      "popularityRank": 64,
+      "popularityRank": 73,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1517,52 +1517,52 @@
       "popularityDelta": 0
     },
     {
-      "id": "4922839",
-      "titleCn": "刘三姐",
-      "titleKr": "류싼제",
-      "url": "https://movie.douban.com/subject/4922839/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
+      "id": "33379740",
+      "titleCn": "人民的选择",
+      "titleKr": "런민더쉬안쩌",
+      "url": "https://movie.douban.com/subject/33379740/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928763923.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 16,
+      "popularityScore": 14,
       "rating": null,
-      "popularityRank": 73,
+      "popularityRank": 64,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
     },
     {
-      "id": "39034318",
-      "titleCn": "成化犁庭第二季：汪直扫穴",
-      "titleKr": "청화리팅디얼지：왕즈싸오쉐",
-      "url": "https://movie.douban.com/subject/39034318/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381982.jpg",
+      "id": "38446752",
+      "titleCn": "再造宋骨",
+      "titleKr": "짜이짜오쏭구",
+      "url": "https://movie.douban.com/subject/38446752/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": null,
+      "popularityScore": 19,
       "rating": null,
+      "popularityRank": 84,
       "qualityRank": null,
-      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": 0
     },
     {
-      "id": "39034317",
-      "titleCn": "成化犁庭第一季：初代伐酋",
-      "titleKr": "청화리팅디이지：추다이파추",
-      "url": "https://movie.douban.com/subject/39034317/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937381980.jpg",
+      "id": "37195444",
+      "titleCn": "染指流年",
+      "titleKr": "란즈류녠",
+      "url": "https://movie.douban.com/subject/37195444/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": null,
+      "popularityScore": 20,
       "rating": null,
+      "popularityRank": 89,
       "qualityRank": null,
-      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": 0
     },
     {
       "id": "37317465",
@@ -1609,38 +1609,6 @@
       "popularityScore": 12,
       "rating": null,
       "popularityRank": 55,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38446752",
-      "titleCn": "再造宋骨",
-      "titleKr": "짜이짜오쏭구",
-      "url": "https://movie.douban.com/subject/38446752/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 19,
-      "rating": null,
-      "popularityRank": 84,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "37195444",
-      "titleCn": "染指流年",
-      "titleKr": "란즈류녠",
-      "url": "https://movie.douban.com/subject/37195444/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 20,
-      "rating": null,
-      "popularityRank": 89,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1742,20 +1710,20 @@
       "popularityDelta": 0
     },
     {
-      "id": "39010151",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
-      "url": "https://movie.douban.com/subject/39010151/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
+      "id": "39083130",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
+      "url": "https://movie.douban.com/subject/39083130/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 17,
+      "popularityScore": null,
       "rating": null,
-      "popularityRank": 79,
       "qualityRank": null,
+      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": null
     },
     {
       "id": "38619176",
@@ -1822,6 +1790,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "39010151",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
+      "url": "https://movie.douban.com/subject/39010151/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937005344.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 79,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38563790",
       "titleCn": "一剑星河渡",
       "titleKr": "이젠싱허두",
@@ -1838,11 +1822,11 @@
       "popularityDelta": 0
     },
     {
-      "id": "39083130",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
-      "url": "https://movie.douban.com/subject/39083130/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
+      "id": "38646779",
+      "titleCn": "穿越女频开局送皇后白月光进东厂",
+      "titleKr": "촨웨뉘핀카이쥐쏭황허우바이웨광진동창",
+      "url": "https://movie.douban.com/subject/38646779/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2935626326.jpg",
       "genres": [
         "muhyeop"
       ],
@@ -1868,6 +1852,22 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
+    },
+    {
+      "id": "39036405",
+      "titleCn": "西格玛式正义：这个剑修正的发邪！",
+      "titleKr": "시거마스정이：저거젠슈정더파셰！",
+      "url": "https://movie.douban.com/subject/39036405/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937406257.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     },
     {
       "id": "37529635",
