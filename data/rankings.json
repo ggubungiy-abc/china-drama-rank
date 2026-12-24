@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T10:08:41+09:00",
-  "checkedAt": "2026-12-23T10:08:41+09:00",
+  "updatedAt": "2026-12-24T10:15:05+09:00",
+  "checkedAt": "2026-12-24T10:15:05+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -526,12 +526,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 12,
+      "popularityScore": 13,
       "rating": 7.3,
       "qualityRank": 31,
-      "popularityRank": 53,
+      "popularityRank": 57,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": -4
     },
     {
       "id": "37196710",
@@ -1076,12 +1076,12 @@
       "genres": [
         "suspense"
       ],
-      "popularityScore": 13,
+      "popularityScore": 12,
       "rating": 6.6,
       "qualityRank": 65,
-      "popularityRank": 57,
+      "popularityRank": 53,
       "qualityDelta": 0,
-      "popularityDelta": 0
+      "popularityDelta": 4
     },
     {
       "id": "35235320",
@@ -1421,22 +1421,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38192991",
-      "titleCn": "征途",
-      "titleKr": "정투",
-      "url": "https://movie.douban.com/subject/38192991/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 12,
-      "rating": null,
-      "popularityRank": 54,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "39090548",
       "titleCn": "大唐憨婿之我姐姐是太子妃 第七季",
       "titleKr": "다탕한쉬즈워제제스타이쯔페이 디치지",
@@ -1451,6 +1435,22 @@
       "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
+    },
+    {
+      "id": "38192991",
+      "titleCn": "征途",
+      "titleKr": "정투",
+      "url": "https://movie.douban.com/subject/38192991/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936058472.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 54,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39089666",
@@ -1630,6 +1630,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "39083130",
+      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
+      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
+      "url": "https://movie.douban.com/subject/39083130/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": null
+    },
+    {
       "id": "37014529",
       "titleCn": "人间惊鸿客",
       "titleKr": "런젠징홍커",
@@ -1710,20 +1726,20 @@
       "popularityDelta": 0
     },
     {
-      "id": "39083130",
-      "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第十季",
-      "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디스지",
-      "url": "https://movie.douban.com/subject/39083130/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937814544.jpg",
+      "id": "38928736",
+      "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
+      "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
+      "url": "https://movie.douban.com/subject/38928736/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936545541.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": null,
+      "popularityScore": 16,
       "rating": null,
+      "popularityRank": 74,
       "qualityRank": null,
-      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": null
+      "popularityDelta": 0
     },
     {
       "id": "38619176",
@@ -1774,22 +1790,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38928736",
-      "titleCn": "将军将我贬妻为妾，圣旨赐下后他慌了",
-      "titleKr": "장쥔장워볜치웨이체，성즈츠샤허우타황러",
-      "url": "https://movie.douban.com/subject/38928736/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936545541.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 16,
-      "rating": null,
-      "popularityRank": 74,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "39010151",
       "titleCn": "护镖人之无敌镖人，开局护送灭世帝女第九季",
       "titleKr": "후뱌오런즈우디뱌오런，카이쥐후쏭몌스디뉘디주지",
@@ -1834,8 +1834,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "39056275",
@@ -1866,8 +1866,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "37529635",
