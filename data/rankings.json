@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-24T10:15:05+09:00",
-  "checkedAt": "2026-12-25T10:09:03+09:00",
+  "updatedAt": "2026-12-26T09:59:08+09:00",
+  "checkedAt": "2026-12-26T09:59:08+09:00",
   "year": "2026",
-  "status": "blocked",
+  "status": "ok",
   "failedSources": [],
   "source": "douban",
   "genres": [
@@ -323,23 +323,6 @@
       "popularityDelta": null
     },
     {
-      "id": "32581224",
-      "titleCn": "我的鸵鸟先生",
-      "titleKr": "워더퉈냐오셴성",
-      "url": "https://movie.douban.com/subject/32581224/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934638230.jpg",
-      "genres": [
-        "hyundai",
-        "romance"
-      ],
-      "popularityScore": null,
-      "rating": 7.5,
-      "qualityRank": 19,
-      "popularityRank": null,
-      "qualityDelta": 0,
-      "popularityDelta": null
-    },
-    {
       "id": "38189883",
       "titleCn": "一家三口在同班",
       "titleKr": "이자싼커우짜이통반",
@@ -351,9 +334,26 @@
       ],
       "popularityScore": null,
       "rating": 7.5,
+      "qualityRank": 19,
+      "popularityRank": null,
+      "qualityDelta": 1,
+      "popularityDelta": null
+    },
+    {
+      "id": "32581224",
+      "titleCn": "我的鸵鸟先生",
+      "titleKr": "워더퉈냐오셴성",
+      "url": "https://movie.douban.com/subject/32581224/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934638230.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": null,
+      "rating": 7.5,
       "qualityRank": 20,
       "popularityRank": null,
-      "qualityDelta": 0,
+      "qualityDelta": -1,
       "popularityDelta": null
     },
     {
@@ -531,7 +531,7 @@
       "qualityRank": 31,
       "popularityRank": 57,
       "qualityDelta": 0,
-      "popularityDelta": -4
+      "popularityDelta": 0
     },
     {
       "id": "37196710",
@@ -874,22 +874,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38194327",
-      "titleCn": "凛冬下的罪恶",
-      "titleKr": "린동샤더쭈이어",
-      "url": "https://movie.douban.com/subject/38194327/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934675359.jpg",
-      "genres": [
-        "suspense"
-      ],
-      "popularityScore": null,
-      "rating": 6.8,
-      "qualityRank": 53,
-      "popularityRank": null,
-      "qualityDelta": 0,
-      "popularityDelta": null
-    },
-    {
       "id": "36415590",
       "titleCn": "唐宫奇案之青雾风鸣",
       "titleKr": "탕공치안즈칭우펑밍",
@@ -900,10 +884,26 @@
       ],
       "popularityScore": 1,
       "rating": 6.8,
-      "qualityRank": 54,
+      "qualityRank": 53,
       "popularityRank": 4,
-      "qualityDelta": 0,
+      "qualityDelta": 1,
       "popularityDelta": 0
+    },
+    {
+      "id": "38194327",
+      "titleCn": "凛冬下的罪恶",
+      "titleKr": "린동샤더쭈이어",
+      "url": "https://movie.douban.com/subject/38194327/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934675359.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": null,
+      "rating": 6.8,
+      "qualityRank": 54,
+      "popularityRank": null,
+      "qualityDelta": -1,
+      "popularityDelta": null
     },
     {
       "id": "38245102",
@@ -1081,7 +1081,7 @@
       "qualityRank": 65,
       "popularityRank": 53,
       "qualityDelta": 0,
-      "popularityDelta": 4
+      "popularityDelta": 0
     },
     {
       "id": "35235320",
@@ -1469,49 +1469,17 @@
       "popularityDelta": null
     },
     {
-      "id": "38364954",
-      "titleCn": "乘风游",
-      "titleKr": "청펑유",
-      "url": "https://movie.douban.com/subject/38364954/",
-      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2930629291.jpg",
+      "id": "38446752",
+      "titleCn": "再造宋骨",
+      "titleKr": "짜이짜오쏭구",
+      "url": "https://movie.douban.com/subject/38446752/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 7,
+      "popularityScore": 19,
       "rating": null,
-      "popularityRank": 31,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "4922839",
-      "titleCn": "刘三姐",
-      "titleKr": "류싼제",
-      "url": "https://movie.douban.com/subject/4922839/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 16,
-      "rating": null,
-      "popularityRank": 73,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "35937225",
-      "titleCn": "九个弹孔",
-      "titleKr": "주거단콩",
-      "url": "https://movie.douban.com/subject/35937225/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 13,
-      "rating": null,
-      "popularityRank": 59,
+      "popularityRank": 84,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1533,33 +1501,33 @@
       "popularityDelta": 0
     },
     {
-      "id": "38446752",
-      "titleCn": "再造宋骨",
-      "titleKr": "짜이짜오쏭구",
-      "url": "https://movie.douban.com/subject/38446752/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2932782930.jpg",
+      "id": "4922839",
+      "titleCn": "刘三姐",
+      "titleKr": "류싼제",
+      "url": "https://movie.douban.com/subject/4922839/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2931077246.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 19,
+      "popularityScore": 16,
       "rating": null,
-      "popularityRank": 84,
+      "popularityRank": 73,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
     },
     {
-      "id": "37195444",
-      "titleCn": "染指流年",
-      "titleKr": "란즈류녠",
-      "url": "https://movie.douban.com/subject/37195444/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
+      "id": "38364954",
+      "titleCn": "乘风游",
+      "titleKr": "청펑유",
+      "url": "https://movie.douban.com/subject/38364954/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2930629291.jpg",
       "genres": [
         "yeoksa"
       ],
-      "popularityScore": 20,
+      "popularityScore": 7,
       "rating": null,
-      "popularityRank": 89,
+      "popularityRank": 31,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1576,6 +1544,22 @@
       "popularityScore": 11,
       "rating": null,
       "popularityRank": 50,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "35937225",
+      "titleCn": "九个弹孔",
+      "titleKr": "주거단콩",
+      "url": "https://movie.douban.com/subject/35937225/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2933860319.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 13,
+      "rating": null,
+      "popularityRank": 59,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1614,6 +1598,22 @@
       "popularityDelta": 0
     },
     {
+      "id": "37195444",
+      "titleCn": "染指流年",
+      "titleKr": "란즈류녠",
+      "url": "https://movie.douban.com/subject/37195444/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 89,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "38574242",
       "titleCn": "终宋2",
       "titleKr": "종쏭2",
@@ -1622,9 +1622,25 @@
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 19,
+      "popularityScore": 18,
       "rating": null,
-      "popularityRank": 85,
+      "popularityRank": 82,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 3
+    },
+    {
+      "id": "38481804",
+      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
+      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
+      "url": "https://movie.douban.com/subject/38481804/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 46,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1662,22 +1678,6 @@
       "popularityDelta": 0
     },
     {
-      "id": "38215992",
-      "titleCn": "少年歌行之天下无双",
-      "titleKr": "사오녠거싱즈톈샤우솽",
-      "url": "https://movie.douban.com/subject/38215992/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929240640.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 6,
-      "rating": null,
-      "popularityRank": 28,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "38231759",
       "titleCn": "行道者之墨狂刀",
       "titleKr": "항다오저즈모쾅다오",
@@ -1689,22 +1689,6 @@
       "popularityScore": 7,
       "rating": null,
       "popularityRank": 32,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38481804",
-      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
-      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
-      "url": "https://movie.douban.com/subject/38481804/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 10,
-      "rating": null,
-      "popularityRank": 46,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1769,6 +1753,22 @@
       "popularityScore": 4,
       "rating": null,
       "popularityRank": 20,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38215992",
+      "titleCn": "少年歌行之天下无双",
+      "titleKr": "사오녠거싱즈톈샤우솽",
+      "url": "https://movie.douban.com/subject/38215992/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929240640.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 6,
+      "rating": null,
+      "popularityRank": 28,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1974,12 +1974,12 @@
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 18,
+      "popularityScore": 19,
       "rating": null,
-      "popularityRank": 82,
+      "popularityRank": 85,
       "qualityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": -3
     }
   ]
 }
