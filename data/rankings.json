@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T09:26:50+09:00",
-  "checkedAt": "2026-12-27T09:26:50+09:00",
+  "updatedAt": "2026-12-28T09:45:40+09:00",
+  "checkedAt": "2026-12-28T09:45:40+09:00",
   "year": "2026",
   "status": "ok",
   "failedSources": [],
@@ -1501,6 +1501,38 @@
       "popularityDelta": 0
     },
     {
+      "id": "37195444",
+      "titleCn": "染指流年",
+      "titleKr": "란즈류녠",
+      "url": "https://movie.douban.com/subject/37195444/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 89,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "37317465",
+      "titleCn": "马背摇篮",
+      "titleKr": "마베이야오란",
+      "url": "https://movie.douban.com/subject/37317465/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928758827.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 50,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
       "id": "35937225",
       "titleCn": "九个弹孔",
       "titleKr": "주거단콩",
@@ -1528,38 +1560,6 @@
       "popularityScore": 14,
       "rating": null,
       "popularityRank": 64,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "37317465",
-      "titleCn": "马背摇篮",
-      "titleKr": "마베이야오란",
-      "url": "https://movie.douban.com/subject/37317465/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2928758827.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 11,
-      "rating": null,
-      "popularityRank": 50,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "37195444",
-      "titleCn": "染指流年",
-      "titleKr": "란즈류녠",
-      "url": "https://movie.douban.com/subject/37195444/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936101209.jpg",
-      "genres": [
-        "yeoksa"
-      ],
-      "popularityScore": 20,
-      "rating": null,
-      "popularityRank": 89,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1638,25 +1638,25 @@
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": null,
+      "popularityScore": 20,
       "rating": null,
+      "popularityRank": 90,
       "qualityRank": null,
-      "popularityRank": null,
       "qualityDelta": null,
       "popularityDelta": null
     },
     {
-      "id": "38481804",
-      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
-      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
-      "url": "https://movie.douban.com/subject/38481804/",
-      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "id": "37014529",
+      "titleCn": "人间惊鸿客",
+      "titleKr": "런젠징홍커",
+      "url": "https://movie.douban.com/subject/37014529/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931924883.jpg",
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 10,
+      "popularityScore": 2,
       "rating": null,
-      "popularityRank": 46,
+      "popularityRank": 10,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1673,6 +1673,22 @@
       "popularityScore": 4,
       "rating": null,
       "popularityRank": 20,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38481804",
+      "titleCn": "谁说没灵根不能修仙的？之无灵证道",
+      "titleKr": "수이숴메이링건부넝슈셴더？즈우링정다오",
+      "url": "https://movie.douban.com/subject/38481804/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2932599595.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 46,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1710,22 +1726,6 @@
       "popularityDelta": null
     },
     {
-      "id": "37014529",
-      "titleCn": "人间惊鸿客",
-      "titleKr": "런젠징홍커",
-      "url": "https://movie.douban.com/subject/37014529/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931924883.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 2,
-      "rating": null,
-      "popularityRank": 10,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
       "id": "38544860",
       "titleCn": "山竹刀",
       "titleKr": "산주다오",
@@ -1737,38 +1737,6 @@
       "popularityScore": 5,
       "rating": null,
       "popularityRank": 24,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38215992",
-      "titleCn": "少年歌行之天下无双",
-      "titleKr": "사오녠거싱즈톈샤우솽",
-      "url": "https://movie.douban.com/subject/38215992/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929240640.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 6,
-      "rating": null,
-      "popularityRank": 28,
-      "qualityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": 0
-    },
-    {
-      "id": "38231759",
-      "titleCn": "行道者之墨狂刀",
-      "titleKr": "항다오저즈모쾅다오",
-      "url": "https://movie.douban.com/subject/38231759/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929517723.jpg",
-      "genres": [
-        "muhyeop"
-      ],
-      "popularityScore": 7,
-      "rating": null,
-      "popularityRank": 32,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
@@ -1830,12 +1798,12 @@
       "genres": [
         "muhyeop"
       ],
-      "popularityScore": 20,
+      "popularityScore": null,
       "rating": null,
-      "popularityRank": 90,
       "qualityRank": null,
+      "popularityRank": null,
       "qualityDelta": null,
-      "popularityDelta": 0
+      "popularityDelta": null
     },
     {
       "id": "38646779",
@@ -1854,11 +1822,11 @@
       "popularityDelta": null
     },
     {
-      "id": "39056275",
-      "titleCn": "末法道士第一季",
-      "titleKr": "모파다오스디이지",
-      "url": "https://movie.douban.com/subject/39056275/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937576810.jpg",
+      "id": "38510117",
+      "titleCn": "魔主沉浮！开局骗女帝下界",
+      "titleKr": "모주천푸！카이쥐폔뉘디샤제",
+      "url": "https://movie.douban.com/subject/38510117/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933156145.jpg",
       "genres": [
         "muhyeop"
       ],
@@ -1866,8 +1834,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": null,
-      "popularityDelta": null
+      "qualityDelta": "new",
+      "popularityDelta": "new"
     },
     {
       "id": "39036405",
@@ -1897,6 +1865,38 @@
       "popularityScore": 3,
       "rating": null,
       "popularityRank": 15,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38215992",
+      "titleCn": "少年歌行之天下无双",
+      "titleKr": "사오녠거싱즈톈샤우솽",
+      "url": "https://movie.douban.com/subject/38215992/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929240640.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 6,
+      "rating": null,
+      "popularityRank": 28,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 0
+    },
+    {
+      "id": "38231759",
+      "titleCn": "行道者之墨狂刀",
+      "titleKr": "항다오저즈모쾅다오",
+      "url": "https://movie.douban.com/subject/38231759/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2929517723.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 32,
       "qualityRank": null,
       "qualityDelta": null,
       "popularityDelta": 0
