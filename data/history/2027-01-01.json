@@ -1,0 +1,1419 @@
+{
+  "updatedAt": "2027-01-01T10:50:00+09:00",
+  "checkedAt": "2027-01-01T10:50:00+09:00",
+  "year": "2027",
+  "status": "ok",
+  "failedSources": [],
+  "source": "douban",
+  "genres": [
+    {
+      "id": "hyundai",
+      "label": "현대극·현실주의"
+    },
+    {
+      "id": "yeoksa",
+      "label": "역사극"
+    },
+    {
+      "id": "romance",
+      "label": "로맨스"
+    },
+    {
+      "id": "muhyeop",
+      "label": "무협·고장극"
+    },
+    {
+      "id": "suspense",
+      "label": "서스펜스·추리"
+    }
+  ],
+  "items": [
+    {
+      "id": "38930783",
+      "titleCn": "农女洗冤录",
+      "titleKr": "농뉘시위안루",
+      "url": "https://movie.douban.com/subject/38930783/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936597002.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 41,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38934350",
+      "titleCn": "荒年神农娘：我靠系统养全村",
+      "titleKr": "황녠선농냥：워카오시통양취안춘",
+      "url": "https://movie.douban.com/subject/38934350/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936629434.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 18,
+      "rating": null,
+      "popularityRank": 77,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39119210",
+      "titleCn": "槿落凛冬",
+      "titleKr": "진뤄린동",
+      "url": "https://movie.douban.com/subject/39119210/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938124069.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 42,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38573592",
+      "titleCn": "王座与青梅",
+      "titleKr": "왕쭤위칭메이",
+      "url": "https://movie.douban.com/subject/38573592/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934469020.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": null,
+      "rating": null,
+      "qualityRank": null,
+      "popularityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "34982847",
+      "titleCn": "旷野之境",
+      "titleKr": "쾅예즈징",
+      "url": "https://movie.douban.com/subject/34982847/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2891595860.jpg",
+      "genres": [
+        "hyundai",
+        "suspense"
+      ],
+      "popularityScore": 1,
+      "rating": null,
+      "popularityRank": 1,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "30365418",
+      "titleCn": "夜旅人",
+      "titleKr": "예뤼런",
+      "url": "https://movie.douban.com/subject/30365418/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936060873.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": 2,
+      "rating": null,
+      "popularityRank": 6,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "25772449",
+      "titleCn": "上官婉儿",
+      "titleKr": "상관완얼",
+      "url": "https://movie.douban.com/subject/25772449/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2174445394.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 3,
+      "rating": null,
+      "popularityRank": 10,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "34854784",
+      "titleCn": "玩家",
+      "titleKr": "완자",
+      "url": "https://movie.douban.com/subject/34854784/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2891646846.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 4,
+      "rating": null,
+      "popularityRank": 14,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35295462",
+      "titleCn": "春花烂漫陈小猪",
+      "titleKr": "춘화란만천샤오주",
+      "url": "https://movie.douban.com/subject/35295462/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2874851695.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 5,
+      "rating": null,
+      "popularityRank": 19,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "30024912",
+      "titleCn": "少年狄仁杰",
+      "titleKr": "사오녠디런제",
+      "url": "https://movie.douban.com/subject/30024912/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934852904.jpg",
+      "genres": [
+        "hyundai",
+        "suspense"
+      ],
+      "popularityScore": 3,
+      "rating": null,
+      "popularityRank": 11,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "30351481",
+      "titleCn": "猫与鼠",
+      "titleKr": "마오위수",
+      "url": "https://movie.douban.com/subject/30351481/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2537122384.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 27,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35489171",
+      "titleCn": "龙骨焚箱",
+      "titleKr": "롱구펀샹",
+      "url": "https://movie.douban.com/subject/35489171/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2922356740.jpg",
+      "genres": [
+        "hyundai",
+        "romance",
+        "suspense"
+      ],
+      "popularityScore": 4,
+      "rating": null,
+      "popularityRank": 15,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "27133192",
+      "titleCn": "中国式关系2",
+      "titleKr": "종궈스관시2",
+      "url": "https://movie.douban.com/subject/27133192/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2871743718.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 9,
+      "rating": null,
+      "popularityRank": 36,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "30466881",
+      "titleCn": "许个愿吧，大喜",
+      "titleKr": "쉬거위안바，다시",
+      "url": "https://movie.douban.com/subject/30466881/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2577869065.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 46,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "26682294",
+      "titleCn": "徽班进京",
+      "titleKr": "후이반진징",
+      "url": "https://movie.douban.com/subject/26682294/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 51,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "25754828",
+      "titleCn": "慢慢地陪着你走",
+      "titleKr": "만만디페이저니쩌우",
+      "url": "https://movie.douban.com/subject/25754828/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2193049996.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 28,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35627583",
+      "titleCn": "琅琊榜3",
+      "titleKr": "랑야방3",
+      "url": "https://movie.douban.com/subject/35627583/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2698465779.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 60,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35654271",
+      "titleCn": "庆余年 第三季",
+      "titleKr": "칭위녠 디싼지",
+      "url": "https://movie.douban.com/subject/35654271/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2922743067.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 15,
+      "rating": null,
+      "popularityRank": 65,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35461573",
+      "titleCn": "国服王者是女生",
+      "titleKr": "궈푸왕저스뉘성",
+      "url": "https://movie.douban.com/subject/35461573/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2647087184.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 73,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39020517",
+      "titleCn": "二嫁老公有点粘",
+      "titleKr": "얼자라오공유뎬잔",
+      "url": "https://movie.douban.com/subject/39020517/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937191442.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 61,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39003918",
+      "titleCn": "屠户后妈嫁到，坏人退退退！",
+      "titleKr": "투후허우마자다오，화이런투이투이투이！",
+      "url": "https://movie.douban.com/subject/39003918/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938166373.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": 15,
+      "rating": null,
+      "popularityRank": 66,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35651900",
+      "titleCn": "阳明传",
+      "titleKr": "양밍촨",
+      "url": "https://movie.douban.com/subject/35651900/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2725782689.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 1,
+      "rating": null,
+      "popularityRank": 2,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35202733",
+      "titleCn": "前进，前进！",
+      "titleKr": "첸진，첸진！",
+      "url": "https://movie.douban.com/subject/35202733/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2642258884.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 2,
+      "rating": null,
+      "popularityRank": 7,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "36809874",
+      "titleCn": "大汉赋·武帝篇",
+      "titleKr": "다한푸·우디폔",
+      "url": "https://movie.douban.com/subject/36809874/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2916239836.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 3,
+      "rating": null,
+      "popularityRank": 12,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39094294",
+      "titleCn": "黄尘里的红",
+      "titleKr": "황천리더홍",
+      "url": "https://movie.douban.com/subject/39094294/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937943297.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 4,
+      "rating": null,
+      "popularityRank": 16,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39009668",
+      "titleCn": "天心月圆",
+      "titleKr": "톈신웨위안",
+      "url": "https://movie.douban.com/subject/39009668/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 5,
+      "rating": null,
+      "popularityRank": 20,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38540215",
+      "titleCn": "大明监察",
+      "titleKr": "다밍젠차",
+      "url": "https://movie.douban.com/subject/38540215/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933759954.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 6,
+      "rating": null,
+      "popularityRank": 23,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38489383",
+      "titleCn": "伏羲传奇",
+      "titleKr": "푸시촨치",
+      "url": "https://movie.douban.com/subject/38489383/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 29,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38372843",
+      "titleCn": "追玉",
+      "titleKr": "주이위",
+      "url": "https://movie.douban.com/subject/38372843/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 8,
+      "rating": null,
+      "popularityRank": 32,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38201642",
+      "titleCn": "资治通鉴",
+      "titleKr": "쯔즈통젠",
+      "url": "https://movie.douban.com/subject/38201642/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935591130.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 9,
+      "rating": null,
+      "popularityRank": 37,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38189545",
+      "titleCn": "苏无名之罪",
+      "titleKr": "쑤우밍즈쭈이",
+      "url": "https://movie.douban.com/subject/38189545/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 43,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37839870",
+      "titleCn": "古田之路",
+      "titleKr": "구톈즈루",
+      "url": "https://movie.douban.com/subject/37839870/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 47,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37354187",
+      "titleCn": "千秋风雨林则徐",
+      "titleKr": "첸추펑위린쩌쉬",
+      "url": "https://movie.douban.com/subject/37354187/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 52,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37344661",
+      "titleCn": "中国1927",
+      "titleKr": "종궈1927",
+      "url": "https://movie.douban.com/subject/37344661/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934079222.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 13,
+      "rating": null,
+      "popularityRank": 56,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37303994",
+      "titleCn": "南京谈判",
+      "titleKr": "난징탄판",
+      "url": "https://movie.douban.com/subject/37303994/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 62,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37287438",
+      "titleCn": "黑雨1894",
+      "titleKr": "헤이위1894",
+      "url": "https://movie.douban.com/subject/37287438/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2919690045.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 15,
+      "rating": null,
+      "popularityRank": 67,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37260199",
+      "titleCn": "延乔兄弟",
+      "titleKr": "옌차오슝디",
+      "url": "https://movie.douban.com/subject/37260199/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936423098.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 16,
+      "rating": null,
+      "popularityRank": 70,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37207378",
+      "titleCn": "重庆号",
+      "titleKr": "총칭하오",
+      "url": "https://movie.douban.com/subject/37207378/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937044359.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 74,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37070280",
+      "titleCn": "楚汉",
+      "titleKr": "추한",
+      "url": "https://movie.douban.com/subject/37070280/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2914092689.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 18,
+      "rating": null,
+      "popularityRank": 78,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "36445509",
+      "titleCn": "江山大同",
+      "titleKr": "장산다통",
+      "url": "https://movie.douban.com/subject/36445509/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2931142650.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 80,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "36330284",
+      "titleCn": "战争和人",
+      "titleKr": "잔정허런",
+      "url": "https://movie.douban.com/subject/36330284/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937021583.jpg",
+      "genres": [
+        "yeoksa"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 83,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38531896",
+      "titleCn": "炼气练了三千年2",
+      "titleKr": "롄치롄러싼첸녠2",
+      "url": "https://movie.douban.com/subject/38531896/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938322460.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 9,
+      "rating": null,
+      "popularityRank": 38,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "27064947",
+      "titleCn": "青云志3",
+      "titleKr": "칭윈즈3",
+      "url": "https://movie.douban.com/subject/27064947/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2477745580.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 1,
+      "rating": null,
+      "popularityRank": 3,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35229465",
+      "titleCn": "妙偶天成",
+      "titleKr": "먀오어우톈청",
+      "url": "https://movie.douban.com/subject/35229465/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2881029615.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 2,
+      "rating": null,
+      "popularityRank": 8,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38365310",
+      "titleCn": "野林向晚星",
+      "titleKr": "예린샹완싱",
+      "url": "https://movie.douban.com/subject/38365310/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2930527716.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 4,
+      "rating": null,
+      "popularityRank": 17,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35332300",
+      "titleCn": "楚天遥",
+      "titleKr": "추톈야오",
+      "url": "https://movie.douban.com/subject/35332300/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2631859935.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 6,
+      "rating": null,
+      "popularityRank": 24,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38928206",
+      "titleCn": "不合适也没关系",
+      "titleKr": "부허스예메이관시",
+      "url": "https://movie.douban.com/subject/38928206/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936543104.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 8,
+      "rating": null,
+      "popularityRank": 33,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38993587",
+      "titleCn": "雾锁情迷2",
+      "titleKr": "우쒀칭미2",
+      "url": "https://movie.douban.com/subject/38993587/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2936719341.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 48,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38930714",
+      "titleCn": "你好，结芬2",
+      "titleKr": "니하오，제펀2",
+      "url": "https://movie.douban.com/subject/38930714/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936596809.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 53,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38646338",
+      "titleCn": "柳叶刀女王",
+      "titleKr": "류예다오뉘왕",
+      "url": "https://movie.douban.com/subject/38646338/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937852184.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 13,
+      "rating": null,
+      "popularityRank": 57,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39003541",
+      "titleCn": "婚夜升温",
+      "titleKr": "훈예성원",
+      "url": "https://movie.douban.com/subject/39003541/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936874963.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 16,
+      "rating": null,
+      "popularityRank": 71,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35800418",
+      "titleCn": "扫描你的心",
+      "titleKr": "싸오먀오니더신",
+      "url": "https://movie.douban.com/subject/35800418/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 75,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35489165",
+      "titleCn": "三线谜回",
+      "titleKr": "싼셴미후이",
+      "url": "https://movie.douban.com/subject/35489165/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937025622.jpg",
+      "genres": [
+        "romance",
+        "suspense"
+      ],
+      "popularityScore": 6,
+      "rating": null,
+      "popularityRank": 25,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38929188",
+      "titleCn": "早安，林思忆",
+      "titleKr": "짜오안，린쓰이",
+      "url": "https://movie.douban.com/subject/38929188/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936546088.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 81,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39088686",
+      "titleCn": "吻我月光",
+      "titleKr": "원워웨광",
+      "url": "https://movie.douban.com/subject/39088686/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937914908.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 84,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35230666",
+      "titleCn": "烟雨神游记·山海行",
+      "titleKr": "옌위선유지·산하이싱",
+      "url": "https://movie.douban.com/subject/35230666/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2920752974.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 1,
+      "rating": null,
+      "popularityRank": 4,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38529104",
+      "titleCn": "走刀人",
+      "titleKr": "쩌우다오런",
+      "url": "https://movie.douban.com/subject/38529104/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2933525856.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 2,
+      "rating": null,
+      "popularityRank": 9,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35736156",
+      "titleCn": "咸鱼飞升",
+      "titleKr": "셴위페이성",
+      "url": "https://movie.douban.com/subject/35736156/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935894022.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 3,
+      "rating": null,
+      "popularityRank": 13,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38639383",
+      "titleCn": "扶摇直上",
+      "titleKr": "푸야오즈상",
+      "url": "https://movie.douban.com/subject/38639383/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2935461573.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 4,
+      "rating": null,
+      "popularityRank": 18,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38393213",
+      "titleCn": "太极山河张三丰",
+      "titleKr": "타이지산허장싼펑",
+      "url": "https://movie.douban.com/subject/38393213/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930985920.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 5,
+      "rating": null,
+      "popularityRank": 21,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37855704",
+      "titleCn": "流星·蝴蝶·剑",
+      "titleKr": "류싱·후뎨·젠",
+      "url": "https://movie.douban.com/subject/37855704/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2929388184.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 6,
+      "rating": null,
+      "popularityRank": 26,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37808923",
+      "titleCn": "雪中悍刀行 第二季",
+      "titleKr": "쉐종한다오싱 디얼지",
+      "url": "https://movie.douban.com/subject/37808923/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2936783600.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 30,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37657781",
+      "titleCn": "十州三境之凤麟",
+      "titleKr": "스저우싼징즈펑린",
+      "url": "https://movie.douban.com/subject/37657781/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2926057455.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 8,
+      "rating": null,
+      "popularityRank": 34,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37517273",
+      "titleCn": "凤舞九天",
+      "titleKr": "펑우주톈",
+      "url": "https://movie.douban.com/subject/37517273/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2934586115.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 9,
+      "rating": null,
+      "popularityRank": 39,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37449288",
+      "titleCn": "秦时明月光",
+      "titleKr": "친스밍웨광",
+      "url": "https://movie.douban.com/subject/37449288/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 44,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37384103",
+      "titleCn": "风灵玉秀",
+      "titleKr": "펑링위슈",
+      "url": "https://movie.douban.com/subject/37384103/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 49,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37346998",
+      "titleCn": "不让江山",
+      "titleKr": "부랑장산",
+      "url": "https://movie.douban.com/subject/37346998/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2930077289.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 54,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "37191620",
+      "titleCn": "万神殿",
+      "titleKr": "완선뎬",
+      "url": "https://movie.douban.com/subject/37191620/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2919638016.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 13,
+      "rating": null,
+      "popularityRank": 58,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "36539440",
+      "titleCn": "一念江南",
+      "titleKr": "이녠장난",
+      "url": "https://movie.douban.com/subject/36539440/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2934265849.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 63,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "36494194",
+      "titleCn": "怀璧夜行",
+      "titleKr": "화이비예싱",
+      "url": "https://movie.douban.com/subject/36494194/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2896117130.jpg",
+      "genres": [
+        "muhyeop"
+      ],
+      "popularityScore": 15,
+      "rating": null,
+      "popularityRank": 68,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35145441",
+      "titleCn": "逆光者",
+      "titleKr": "니광저",
+      "url": "https://movie.douban.com/subject/35145441/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2627790945.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 1,
+      "rating": null,
+      "popularityRank": 5,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "36765889",
+      "titleCn": "天行九歌",
+      "titleKr": "톈싱주거",
+      "url": "https://movie.douban.com/subject/36765889/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2923808068.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 5,
+      "rating": null,
+      "popularityRank": 22,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35503556",
+      "titleCn": "蝶证",
+      "titleKr": "뎨정",
+      "url": "https://movie.douban.com/subject/35503556/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938488359.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 7,
+      "rating": null,
+      "popularityRank": 31,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "38540924",
+      "titleCn": "大嫂",
+      "titleKr": "다싸오",
+      "url": "https://movie.douban.com/subject/38540924/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2936437936.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 8,
+      "rating": null,
+      "popularityRank": 35,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "35716078",
+      "titleCn": "临渊",
+      "titleKr": "린위안",
+      "url": "https://movie.douban.com/subject/35716078/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2871743613.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 9,
+      "rating": null,
+      "popularityRank": 40,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39171457",
+      "titleCn": "张良计与过墙梯",
+      "titleKr": "장량지위궈창티",
+      "url": "https://movie.douban.com/subject/39171457/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 10,
+      "rating": null,
+      "popularityRank": 45,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39169233",
+      "titleCn": "法医秦明之玩偶之家",
+      "titleKr": "파이친밍즈완어우즈자",
+      "url": "https://movie.douban.com/subject/39169233/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938638350.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 11,
+      "rating": null,
+      "popularityRank": 50,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39168069",
+      "titleCn": "秋色鸢尾",
+      "titleKr": "추써위안웨이",
+      "url": "https://movie.douban.com/subject/39168069/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938611568.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 12,
+      "rating": null,
+      "popularityRank": 55,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39151656",
+      "titleCn": "张小乙下南京",
+      "titleKr": "장샤오이샤난징",
+      "url": "https://movie.douban.com/subject/39151656/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2938432901.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 13,
+      "rating": null,
+      "popularityRank": 59,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39137977",
+      "titleCn": "假面陷阱",
+      "titleKr": "자몐셴징",
+      "url": "https://movie.douban.com/subject/39137977/",
+      "cover": "https://asset.doubanio.com/cuphead/movie-static/pics/tv_default_large.png",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 64,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39102435",
+      "titleCn": "巩俐主演未定名新剧",
+      "titleKr": "공리주옌웨이딩밍신쥐",
+      "url": "https://movie.douban.com/subject/39102435/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937967935.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 15,
+      "rating": null,
+      "popularityRank": 69,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39093682",
+      "titleCn": "那天是个奇迹",
+      "titleKr": "나톈스거치지",
+      "url": "https://movie.douban.com/subject/39093682/",
+      "cover": "https://img2.doubanio.com/view/photo/s_ratio_poster/public/p2937941921.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 16,
+      "rating": null,
+      "popularityRank": 72,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39088822",
+      "titleCn": "孤身设陷",
+      "titleKr": "구선서셴",
+      "url": "https://movie.douban.com/subject/39088822/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937915625.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 17,
+      "rating": null,
+      "popularityRank": 76,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39059791",
+      "titleCn": "破茧之夜",
+      "titleKr": "포젠즈예",
+      "url": "https://movie.douban.com/subject/39059791/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937600398.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 18,
+      "rating": null,
+      "popularityRank": 79,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39059722",
+      "titleCn": "猎冰行动",
+      "titleKr": "례빙싱동",
+      "url": "https://movie.douban.com/subject/39059722/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937892788.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 19,
+      "rating": null,
+      "popularityRank": 82,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
+      "id": "39030890",
+      "titleCn": "怪物",
+      "titleKr": "과이우",
+      "url": "https://movie.douban.com/subject/39030890/",
+      "cover": "https://img9.doubanio.com/view/photo/s_ratio_poster/public/p2937347124.jpg",
+      "genres": [
+        "suspense"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 85,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    }
+  ]
+}
