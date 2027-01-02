@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T10:50:00+09:00",
-  "checkedAt": "2027-01-01T10:50:00+09:00",
+  "updatedAt": "2027-01-02T10:51:56+09:00",
+  "checkedAt": "2027-01-02T10:51:56+09:00",
   "year": "2027",
   "status": "ok",
   "failedSources": [],
@@ -29,6 +29,22 @@
   ],
   "items": [
     {
+      "id": "37402769",
+      "titleCn": "芳名三九",
+      "titleKr": "팡밍싼주",
+      "url": "https://movie.douban.com/subject/37402769/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937030129.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 1,
+      "rating": null,
+      "popularityRank": 1,
+      "qualityRank": null,
+      "qualityDelta": "new",
+      "popularityDelta": "new"
+    },
+    {
       "id": "38930783",
       "titleCn": "农女洗冤录",
       "titleKr": "농뉘시위안루",
@@ -37,12 +53,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 10,
+      "popularityScore": 11,
       "rating": null,
-      "popularityRank": 41,
+      "popularityRank": 46,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "38934350",
@@ -53,9 +69,25 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 18,
+      "popularityScore": 19,
       "rating": null,
-      "popularityRank": 77,
+      "popularityRank": 80,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": -3
+    },
+    {
+      "id": "39119211",
+      "titleCn": "立春",
+      "titleKr": "리춘",
+      "url": "https://movie.douban.com/subject/39119211/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938124070.jpg",
+      "genres": [
+        "hyundai"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 84,
       "qualityRank": null,
       "qualityDelta": "new",
       "popularityDelta": "new"
@@ -70,9 +102,26 @@
         "hyundai",
         "romance"
       ],
-      "popularityScore": 10,
+      "popularityScore": 8,
       "rating": null,
-      "popularityRank": 42,
+      "popularityRank": 32,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": 10
+    },
+    {
+      "id": "39166940",
+      "titleCn": "墨先生，你耳朵红了",
+      "titleKr": "모셴성，니얼둬홍러",
+      "url": "https://movie.douban.com/subject/39166940/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938592339.jpg",
+      "genres": [
+        "hyundai",
+        "romance"
+      ],
+      "popularityScore": 20,
+      "rating": null,
+      "popularityRank": 85,
       "qualityRank": null,
       "qualityDelta": "new",
       "popularityDelta": "new"
@@ -91,8 +140,8 @@
       "rating": null,
       "qualityRank": null,
       "popularityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": null
     },
     {
       "id": "34982847",
@@ -104,12 +153,12 @@
         "hyundai",
         "suspense"
       ],
-      "popularityScore": 1,
+      "popularityScore": 2,
       "rating": null,
-      "popularityRank": 1,
+      "popularityRank": 6,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "30365418",
@@ -121,12 +170,12 @@
         "hyundai",
         "romance"
       ],
-      "popularityScore": 2,
+      "popularityScore": 3,
       "rating": null,
-      "popularityRank": 6,
+      "popularityRank": 10,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -4
     },
     {
       "id": "25772449",
@@ -137,12 +186,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 3,
+      "popularityScore": 4,
       "rating": null,
-      "popularityRank": 10,
+      "popularityRank": 14,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -4
     },
     {
       "id": "34854784",
@@ -153,12 +202,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 4,
+      "popularityScore": 5,
       "rating": null,
-      "popularityRank": 14,
+      "popularityRank": 19,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "35295462",
@@ -169,12 +218,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 5,
+      "popularityScore": 6,
       "rating": null,
-      "popularityRank": 19,
+      "popularityRank": 23,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -4
     },
     {
       "id": "30024912",
@@ -190,8 +239,8 @@
       "rating": null,
       "popularityRank": 11,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "30351481",
@@ -202,12 +251,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 7,
+      "popularityScore": 8,
       "rating": null,
-      "popularityRank": 27,
+      "popularityRank": 33,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -6
     },
     {
       "id": "35489171",
@@ -224,8 +273,8 @@
       "rating": null,
       "popularityRank": 15,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "27133192",
@@ -236,12 +285,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 9,
+      "popularityScore": 10,
       "rating": null,
-      "popularityRank": 36,
+      "popularityRank": 41,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "30466881",
@@ -252,12 +301,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 11,
+      "popularityScore": 12,
       "rating": null,
-      "popularityRank": 46,
+      "popularityRank": 51,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "26682294",
@@ -268,12 +317,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 12,
+      "popularityScore": 13,
       "rating": null,
-      "popularityRank": 51,
+      "popularityRank": 56,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "25754828",
@@ -289,8 +338,8 @@
       "rating": null,
       "popularityRank": 28,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35627583",
@@ -301,12 +350,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 14,
+      "popularityScore": 15,
       "rating": null,
-      "popularityRank": 60,
+      "popularityRank": 65,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "35654271",
@@ -317,12 +366,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 15,
+      "popularityScore": 16,
       "rating": null,
-      "popularityRank": 65,
+      "popularityRank": 70,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "35461573",
@@ -333,46 +382,12 @@
       "genres": [
         "hyundai"
       ],
-      "popularityScore": 17,
+      "popularityScore": 18,
       "rating": null,
-      "popularityRank": 73,
+      "popularityRank": 77,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
-    },
-    {
-      "id": "39020517",
-      "titleCn": "二嫁老公有点粘",
-      "titleKr": "얼자라오공유뎬잔",
-      "url": "https://movie.douban.com/subject/39020517/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937191442.jpg",
-      "genres": [
-        "hyundai",
-        "romance"
-      ],
-      "popularityScore": 14,
-      "rating": null,
-      "popularityRank": 61,
-      "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
-    },
-    {
-      "id": "39003918",
-      "titleCn": "屠户后妈嫁到，坏人退退退！",
-      "titleKr": "투후허우마자다오，화이런투이투이투이！",
-      "url": "https://movie.douban.com/subject/39003918/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938166373.jpg",
-      "genres": [
-        "hyundai",
-        "romance"
-      ],
-      "popularityScore": 15,
-      "rating": null,
-      "popularityRank": 66,
-      "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -4
     },
     {
       "id": "35651900",
@@ -387,8 +402,8 @@
       "rating": null,
       "popularityRank": 2,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35202733",
@@ -403,8 +418,8 @@
       "rating": null,
       "popularityRank": 7,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "36809874",
@@ -419,8 +434,8 @@
       "rating": null,
       "popularityRank": 12,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39094294",
@@ -435,8 +450,8 @@
       "rating": null,
       "popularityRank": 16,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39009668",
@@ -451,8 +466,8 @@
       "rating": null,
       "popularityRank": 20,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38540215",
@@ -465,10 +480,10 @@
       ],
       "popularityScore": 6,
       "rating": null,
-      "popularityRank": 23,
+      "popularityRank": 24,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "38489383",
@@ -483,8 +498,8 @@
       "rating": null,
       "popularityRank": 29,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38372843",
@@ -497,10 +512,10 @@
       ],
       "popularityScore": 8,
       "rating": null,
-      "popularityRank": 32,
+      "popularityRank": 34,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -2
     },
     {
       "id": "38201642",
@@ -515,8 +530,8 @@
       "rating": null,
       "popularityRank": 37,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38189545",
@@ -529,10 +544,10 @@
       ],
       "popularityScore": 10,
       "rating": null,
-      "popularityRank": 43,
+      "popularityRank": 42,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 1
     },
     {
       "id": "37839870",
@@ -547,8 +562,8 @@
       "rating": null,
       "popularityRank": 47,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37354187",
@@ -563,8 +578,8 @@
       "rating": null,
       "popularityRank": 52,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37344661",
@@ -577,10 +592,10 @@
       ],
       "popularityScore": 13,
       "rating": null,
-      "popularityRank": 56,
+      "popularityRank": 57,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "37303994",
@@ -593,10 +608,10 @@
       ],
       "popularityScore": 14,
       "rating": null,
-      "popularityRank": 62,
+      "popularityRank": 61,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 1
     },
     {
       "id": "37287438",
@@ -609,10 +624,10 @@
       ],
       "popularityScore": 15,
       "rating": null,
-      "popularityRank": 67,
+      "popularityRank": 66,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 1
     },
     {
       "id": "37260199",
@@ -625,10 +640,10 @@
       ],
       "popularityScore": 16,
       "rating": null,
-      "popularityRank": 70,
+      "popularityRank": 71,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "37207378",
@@ -643,8 +658,8 @@
       "rating": null,
       "popularityRank": 74,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37070280",
@@ -659,8 +674,8 @@
       "rating": null,
       "popularityRank": 78,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "36445509",
@@ -673,10 +688,10 @@
       ],
       "popularityScore": 19,
       "rating": null,
-      "popularityRank": 80,
+      "popularityRank": 81,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "36330284",
@@ -689,10 +704,10 @@
       ],
       "popularityScore": 20,
       "rating": null,
-      "popularityRank": 83,
+      "popularityRank": 86,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -3
     },
     {
       "id": "38531896",
@@ -703,12 +718,12 @@
       "genres": [
         "romance"
       ],
-      "popularityScore": 9,
+      "popularityScore": 10,
       "rating": null,
-      "popularityRank": 38,
+      "popularityRank": 43,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "27064947",
@@ -723,8 +738,8 @@
       "rating": null,
       "popularityRank": 3,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35229465",
@@ -739,8 +754,8 @@
       "rating": null,
       "popularityRank": 8,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38365310",
@@ -755,8 +770,8 @@
       "rating": null,
       "popularityRank": 17,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35332300",
@@ -769,10 +784,10 @@
       ],
       "popularityScore": 6,
       "rating": null,
-      "popularityRank": 24,
+      "popularityRank": 25,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "38928206",
@@ -783,12 +798,12 @@
       "genres": [
         "romance"
       ],
-      "popularityScore": 8,
+      "popularityScore": 9,
       "rating": null,
-      "popularityRank": 33,
+      "popularityRank": 38,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -5
     },
     {
       "id": "38993587",
@@ -803,8 +818,8 @@
       "rating": null,
       "popularityRank": 48,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38930714",
@@ -819,8 +834,8 @@
       "rating": null,
       "popularityRank": 53,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38646338",
@@ -833,10 +848,42 @@
       ],
       "popularityScore": 13,
       "rating": null,
-      "popularityRank": 57,
+      "popularityRank": 58,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
+    },
+    {
+      "id": "39020517",
+      "titleCn": "二嫁老公有点粘",
+      "titleKr": "얼자라오공유뎬잔",
+      "url": "https://movie.douban.com/subject/39020517/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937191442.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 14,
+      "rating": null,
+      "popularityRank": 62,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": -1
+    },
+    {
+      "id": "39003918",
+      "titleCn": "屠户后妈嫁到，坏人退退退！",
+      "titleKr": "투후허우마자다오，화이런투이투이투이！",
+      "url": "https://movie.douban.com/subject/39003918/",
+      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2938166373.jpg",
+      "genres": [
+        "romance"
+      ],
+      "popularityScore": 15,
+      "rating": null,
+      "popularityRank": 67,
+      "qualityRank": null,
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "39003541",
@@ -849,10 +896,10 @@
       ],
       "popularityScore": 16,
       "rating": null,
-      "popularityRank": 71,
+      "popularityRank": 72,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "35800418",
@@ -867,8 +914,8 @@
       "rating": null,
       "popularityRank": 75,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35489165",
@@ -882,10 +929,10 @@
       ],
       "popularityScore": 6,
       "rating": null,
-      "popularityRank": 25,
+      "popularityRank": 26,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "38929188",
@@ -898,26 +945,10 @@
       ],
       "popularityScore": 19,
       "rating": null,
-      "popularityRank": 81,
+      "popularityRank": 82,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
-    },
-    {
-      "id": "39088686",
-      "titleCn": "吻我月光",
-      "titleKr": "원워웨광",
-      "url": "https://movie.douban.com/subject/39088686/",
-      "cover": "https://img3.doubanio.com/view/photo/s_ratio_poster/public/p2937914908.jpg",
-      "genres": [
-        "romance"
-      ],
-      "popularityScore": 20,
-      "rating": null,
-      "popularityRank": 84,
-      "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "35230666",
@@ -932,8 +963,8 @@
       "rating": null,
       "popularityRank": 4,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38529104",
@@ -948,8 +979,8 @@
       "rating": null,
       "popularityRank": 9,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35736156",
@@ -964,8 +995,8 @@
       "rating": null,
       "popularityRank": 13,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38639383",
@@ -980,8 +1011,8 @@
       "rating": null,
       "popularityRank": 18,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38393213",
@@ -996,8 +1027,8 @@
       "rating": null,
       "popularityRank": 21,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37855704",
@@ -1010,10 +1041,10 @@
       ],
       "popularityScore": 6,
       "rating": null,
-      "popularityRank": 26,
+      "popularityRank": 27,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "37808923",
@@ -1028,8 +1059,8 @@
       "rating": null,
       "popularityRank": 30,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37657781",
@@ -1042,10 +1073,10 @@
       ],
       "popularityScore": 8,
       "rating": null,
-      "popularityRank": 34,
+      "popularityRank": 35,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "37517273",
@@ -1060,8 +1091,8 @@
       "rating": null,
       "popularityRank": 39,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37449288",
@@ -1076,8 +1107,8 @@
       "rating": null,
       "popularityRank": 44,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37384103",
@@ -1092,8 +1123,8 @@
       "rating": null,
       "popularityRank": 49,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37346998",
@@ -1108,8 +1139,8 @@
       "rating": null,
       "popularityRank": 54,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "37191620",
@@ -1122,10 +1153,10 @@
       ],
       "popularityScore": 13,
       "rating": null,
-      "popularityRank": 58,
+      "popularityRank": 59,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "36539440",
@@ -1140,8 +1171,8 @@
       "rating": null,
       "popularityRank": 63,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "36494194",
@@ -1156,8 +1187,8 @@
       "rating": null,
       "popularityRank": 68,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35145441",
@@ -1172,8 +1203,8 @@
       "rating": null,
       "popularityRank": 5,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "36765889",
@@ -1188,8 +1219,8 @@
       "rating": null,
       "popularityRank": 22,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "35503556",
@@ -1204,8 +1235,8 @@
       "rating": null,
       "popularityRank": 31,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "38540924",
@@ -1218,10 +1249,10 @@
       ],
       "popularityScore": 8,
       "rating": null,
-      "popularityRank": 35,
+      "popularityRank": 36,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "35716078",
@@ -1236,8 +1267,8 @@
       "rating": null,
       "popularityRank": 40,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39171457",
@@ -1252,8 +1283,8 @@
       "rating": null,
       "popularityRank": 45,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39169233",
@@ -1268,8 +1299,8 @@
       "rating": null,
       "popularityRank": 50,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39168069",
@@ -1284,8 +1315,8 @@
       "rating": null,
       "popularityRank": 55,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39151656",
@@ -1298,10 +1329,10 @@
       ],
       "popularityScore": 13,
       "rating": null,
-      "popularityRank": 59,
+      "popularityRank": 60,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "39137977",
@@ -1316,8 +1347,8 @@
       "rating": null,
       "popularityRank": 64,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39102435",
@@ -1332,8 +1363,8 @@
       "rating": null,
       "popularityRank": 69,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39093682",
@@ -1346,10 +1377,10 @@
       ],
       "popularityScore": 16,
       "rating": null,
-      "popularityRank": 72,
+      "popularityRank": 73,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "39088822",
@@ -1364,8 +1395,8 @@
       "rating": null,
       "popularityRank": 76,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39059791",
@@ -1380,8 +1411,8 @@
       "rating": null,
       "popularityRank": 79,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": 0
     },
     {
       "id": "39059722",
@@ -1394,10 +1425,10 @@
       ],
       "popularityScore": 19,
       "rating": null,
-      "popularityRank": 82,
+      "popularityRank": 83,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -1
     },
     {
       "id": "39030890",
@@ -1410,10 +1441,10 @@
       ],
       "popularityScore": 20,
       "rating": null,
-      "popularityRank": 85,
+      "popularityRank": 87,
       "qualityRank": null,
-      "qualityDelta": "new",
-      "popularityDelta": "new"
+      "qualityDelta": null,
+      "popularityDelta": -2
     }
   ]
 }
